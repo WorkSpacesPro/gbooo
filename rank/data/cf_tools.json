@@ -11,7 +11,7 @@
     "full_name": "benvinegar/counterscale",
     "html_url": "https://github.com/benvinegar/counterscale",
     "description": "Scalable web analytics you run yourself on Cloudflare",
-    "stars": 2215,
+    "stars": 2214,
     "forks": 146,
     "language": "TypeScript"
   },
@@ -19,7 +19,7 @@
     "full_name": "RavelloH/InsightFlare",
     "html_url": "https://github.com/RavelloH/InsightFlare",
     "description": "A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.",
-    "stars": 759,
+    "stars": 767,
     "forks": 19,
     "language": "TypeScript"
   },
@@ -36,14 +36,14 @@
     "html_url": "https://github.com/shivamanupadi/traks",
     "description": "Self-hosted, privacy-friendly web analytics that deploys into your own Cloudflare account in two minutes. Free forever, MIT.",
     "stars": 350,
-    "forks": 29,
+    "forks": 30,
     "language": "TypeScript"
   },
   {
     "full_name": "uxiaohan/HanAnalytics",
     "html_url": "https://github.com/uxiaohan/HanAnalytics",
     "description": "一个简单的网络分析跟踪器和仪表板，在 Cloudflare Pages 上即可快速部署的网站分析仪表板,无成本稳定运行",
-    "stars": 280,
+    "stars": 279,
     "forks": 169,
     "language": "Less"
   },
@@ -72,19 +72,19 @@
     "language": "TypeScript"
   },
   {
+    "full_name": "qiayue/pvuv.ai",
+    "html_url": "https://github.com/qiayue/pvuv.ai",
+    "description": "PVUV.ai : Privacy-friendly, self-hosted web analytics with built-in invalid-traffic detection and AdSense protection. Runs on Cloudflare Workers + D1.",
+    "stars": 114,
+    "forks": 53,
+    "language": "TypeScript"
+  },
+  {
     "full_name": "rohanprasadofficial/cloudflare-analytics-explorer",
     "html_url": "https://github.com/rohanprasadofficial/cloudflare-analytics-explorer",
     "description": "cute little cloudflare analytics engine dashboards",
     "stars": 113,
     "forks": 7,
-    "language": "TypeScript"
-  },
-  {
-    "full_name": "qiayue/pvuv.ai",
-    "html_url": "https://github.com/qiayue/pvuv.ai",
-    "description": "PVUV.ai : Privacy-friendly, self-hosted web analytics with built-in invalid-traffic detection and AdSense protection. Runs on Cloudflare Workers + D1.",
-    "stars": 112,
-    "forks": 53,
     "language": "TypeScript"
   },
   {

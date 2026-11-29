@@ -11,15 +11,15 @@
     "full_name": "MarSeventh/CloudFlare-ImgBed",
     "html_url": "https://github.com/MarSeventh/CloudFlare-ImgBed",
     "description": "🏖️ A serverless, open-source file hosting solution built on Cloudflare. Supports image hosting, secure file storage, and personal cloud drive capabilities.",
-    "stars": 6986,
-    "forks": 8903,
+    "stars": 6994,
+    "forks": 8912,
     "language": "JavaScript"
   },
   {
     "full_name": "cf-pages/Telegraph-Image",
     "html_url": "https://github.com/cf-pages/Telegraph-Image",
     "description": "Image Hosting solution, Flickr/imgur alternative, make it easy for users to share their images. Using Cloudflare Pages and Telegraph.",
-    "stars": 4706,
+    "stars": 4707,
     "forks": 8830,
     "language": "HTML"
   },
@@ -27,7 +27,7 @@
     "full_name": "elliothux/open-compute",
     "html_url": "https://github.com/elliothux/open-compute",
     "description": "Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vectorize、AI Search、Artifacts、Static Assets、Service Bindings、Dynamic Workers、LogTail、Gateway in one Rust binary.",
-    "stars": 4447,
+    "stars": 4521,
     "forks": 341,
     "language": "Rust"
   },
@@ -51,7 +51,7 @@
     "full_name": "vikiboss/r2-web",
     "html_url": "https://github.com/vikiboss/r2-web",
     "description": "📁 轻盈优雅的 Web 原生 Cloudflare R2 桶文件管理器，一切皆在浏览器中完成。 \\| 📁 A lightweight, elegant, pure-browser Cloudflare R2 file manager. Everything happens right in your browser.",
-    "stars": 507,
+    "stars": 506,
     "forks": 107,
     "language": "JavaScript"
   },
@@ -107,7 +107,7 @@
     "full_name": "CaddyBuilds/caddy-cloudflare",
     "html_url": "https://github.com/CaddyBuilds/caddy-cloudflare",
     "description": "Caddy Docker image with Cloudflare DNS module",
-    "stars": 340,
+    "stars": 341,
     "forks": 81,
     "language": "Dockerfile"
   },
@@ -155,8 +155,8 @@
     "full_name": "KJGX66F/unikraft-xray-node",
     "html_url": "https://github.com/KJGX66F/unikraft-xray-node",
     "description": "Unikraft Cloud xray VLESS node: WS primary + XHTTP backup, direct + Cloudflare dual links. GitHub Actions builds the image to GHCR; fork and build your own.",
-    "stars": 221,
-    "forks": 412,
+    "stars": 227,
+    "forks": 425,
     "language": "Shell"
   },
   {
@@ -212,7 +212,7 @@
     "html_url": "https://github.com/Cherry/placeholders.dev",
     "description": "Generate custom placeholder images, powered by Cloudflare Workers in 330+ edge locations",
     "stars": 163,
-    "forks": 102,
+    "forks": 101,
     "language": "TypeScript"
   },
   {
