@@ -3,8 +3,8 @@
     "full_name": "miantiao-me/Sink",
     "html_url": "https://github.com/miantiao-me/Sink",
     "description": "⚡ A Simple, Speedy, Secure, and Serverless Link Shortener with Analytics, Running Entirely on Cloudflare.",
-    "stars": 7301,
-    "forks": 5433,
+    "stars": 7302,
+    "forks": 5434,
     "language": "TypeScript"
   },
   {
@@ -19,7 +19,7 @@
     "full_name": "RavelloH/InsightFlare",
     "html_url": "https://github.com/RavelloH/InsightFlare",
     "description": "A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.",
-    "stars": 767,
+    "stars": 771,
     "forks": 19,
     "language": "TypeScript"
   },
@@ -28,14 +28,14 @@
     "html_url": "https://github.com/TangSY/edge-next-starter",
     "description": "An out‑of‑the‑box Next.js + Cloudflare full‑stack starter integrating Edge Runtime, D1 database, R2 storage, KV cache, Analytics Engine hooks, and a complete CI/CD pipeline.一个开箱即用的 Next.js + Cloudflare 全栈项目模板，集成 Edge Runtime、D1 数据库、R2 存储和完整的 CI/CD 流程。",
     "stars": 475,
-    "forks": 102,
+    "forks": 101,
     "language": "TypeScript"
   },
   {
     "full_name": "shivamanupadi/traks",
     "html_url": "https://github.com/shivamanupadi/traks",
     "description": "Self-hosted, privacy-friendly web analytics that deploys into your own Cloudflare account in two minutes. Free forever, MIT.",
-    "stars": 350,
+    "stars": 351,
     "forks": 30,
     "language": "TypeScript"
   },
@@ -75,8 +75,8 @@
     "full_name": "qiayue/pvuv.ai",
     "html_url": "https://github.com/qiayue/pvuv.ai",
     "description": "PVUV.ai : Privacy-friendly, self-hosted web analytics with built-in invalid-traffic detection and AdSense protection. Runs on Cloudflare Workers + D1.",
-    "stars": 114,
-    "forks": 53,
+    "stars": 123,
+    "forks": 54,
     "language": "TypeScript"
   },
   {

@@ -3,7 +3,7 @@
     "full_name": "Molunerfinn/PicGo",
     "html_url": "https://github.com/Molunerfinn/PicGo",
     "description": ":rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services  (S3, GitHub, Cloudflare R2, Imgur, Aliyun OSS...). Paste, upload, done.",
-    "stars": 27529,
+    "stars": 27532,
     "forks": 2340,
     "language": "TypeScript"
   },
@@ -11,8 +11,8 @@
     "full_name": "MarSeventh/CloudFlare-ImgBed",
     "html_url": "https://github.com/MarSeventh/CloudFlare-ImgBed",
     "description": "🏖️ A serverless, open-source file hosting solution built on Cloudflare. Supports image hosting, secure file storage, and personal cloud drive capabilities.",
-    "stars": 6994,
-    "forks": 8912,
+    "stars": 7000,
+    "forks": 8921,
     "language": "JavaScript"
   },
   {
@@ -20,15 +20,15 @@
     "html_url": "https://github.com/cf-pages/Telegraph-Image",
     "description": "Image Hosting solution, Flickr/imgur alternative, make it easy for users to share their images. Using Cloudflare Pages and Telegraph.",
     "stars": 4707,
-    "forks": 8830,
+    "forks": 8827,
     "language": "HTML"
   },
   {
     "full_name": "elliothux/open-compute",
     "html_url": "https://github.com/elliothux/open-compute",
     "description": "Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vectorize、AI Search、Artifacts、Static Assets、Service Bindings、Dynamic Workers、LogTail、Gateway in one Rust binary.",
-    "stars": 4521,
-    "forks": 341,
+    "stars": 4591,
+    "forks": 340,
     "language": "Rust"
   },
   {
@@ -115,8 +115,8 @@
     "full_name": "saurav-z/free-image-generation-api",
     "html_url": "https://github.com/saurav-z/free-image-generation-api",
     "description": "Free AI Image Generation API using Cloudflare Workers",
-    "stars": 330,
-    "forks": 132,
+    "stars": 331,
+    "forks": 133,
     "language": "HTML"
   },
   {
@@ -144,6 +144,14 @@
     "language": "Go"
   },
   {
+    "full_name": "KJGX66F/unikraft-xray-node",
+    "html_url": "https://github.com/KJGX66F/unikraft-xray-node",
+    "description": "Unikraft Cloud xray VLESS node: WS primary + XHTTP backup, direct + Cloudflare dual links. GitHub Actions builds the image to GHCR; fork and build your own.",
+    "stars": 235,
+    "forks": 435,
+    "language": "Shell"
+  },
+  {
     "full_name": "WuMingDao/zenith-image-generator",
     "html_url": "https://github.com/WuMingDao/zenith-image-generator",
     "description": "Modern AI image generator with multi-provider support (Gitee AI, HuggingFace, ModelScope), OpenAI-compatible API, token rotation, and one-click deployment to Cloudflare Pages.",
@@ -152,18 +160,10 @@
     "language": "TypeScript"
   },
   {
-    "full_name": "KJGX66F/unikraft-xray-node",
-    "html_url": "https://github.com/KJGX66F/unikraft-xray-node",
-    "description": "Unikraft Cloud xray VLESS node: WS primary + XHTTP backup, direct + Cloudflare dual links. GitHub Actions builds the image to GHCR; fork and build your own.",
-    "stars": 227,
-    "forks": 425,
-    "language": "Shell"
-  },
-  {
     "full_name": "Defiabell/shotsync",
     "html_url": "https://github.com/Defiabell/shotsync",
     "description": "Self-hosted cross-device image & text pool on Cloudflare's free tier (Worker + R2). PWA client, no app install, signed share links.",
-    "stars": 213,
+    "stars": 214,
     "forks": 14,
     "language": "TypeScript"
   },
