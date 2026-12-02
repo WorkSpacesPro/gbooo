@@ -3,239 +3,239 @@
     "full_name": "affaan-m/ECC",
     "html_url": "https://github.com/affaan-m/ECC",
     "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-    "stars": 314375,
-    "forks": 46125,
+    "stars": 315306,
+    "forks": 46209,
     "language": "JavaScript"
   },
   {
     "full_name": "react/react",
     "html_url": "https://github.com/react/react",
     "description": "The library for web and native user interfaces.",
-    "stars": 253011,
-    "forks": 51900,
+    "stars": 252796,
+    "forks": 51962,
     "language": "JavaScript"
   },
   {
     "full_name": "DietrichGebert/ponytail",
     "html_url": "https://github.com/DietrichGebert/ponytail",
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "stars": 202806,
-    "forks": 11600,
+    "stars": 203642,
+    "forks": 11670,
     "language": "JavaScript"
   },
   {
     "full_name": "trekhleb/javascript-algorithms",
     "html_url": "https://github.com/trekhleb/javascript-algorithms",
     "description": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-    "stars": 196775,
-    "forks": 30955,
+    "stars": 196763,
+    "forks": 30953,
     "language": "JavaScript"
   },
   {
     "full_name": "CyC2018/CS-Notes",
     "html_url": "https://github.com/CyC2018/CS-Notes",
     "description": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计",
-    "stars": 186630,
-    "forks": 50572,
+    "stars": 186635,
+    "forks": 50565,
     "language": "JavaScript"
   },
   {
     "full_name": "twbs/bootstrap",
     "html_url": "https://github.com/twbs/bootstrap",
     "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-    "stars": 175126,
-    "forks": 78906,
+    "stars": 175128,
+    "forks": 78956,
     "language": "JavaScript"
   },
   {
     "full_name": "Snailclimb/JavaGuide",
     "html_url": "https://github.com/Snailclimb/JavaGuide",
     "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-    "stars": 159747,
-    "forks": 46082,
+    "stars": 159775,
+    "forks": 46083,
     "language": "JavaScript"
   },
   {
     "full_name": "airbnb/javascript",
     "html_url": "https://github.com/airbnb/javascript",
     "description": "JavaScript Style Guide",
-    "stars": 148018,
-    "forks": 26462,
+    "stars": 148015,
+    "forks": 26464,
     "language": "JavaScript"
   },
   {
     "full_name": "vercel/next.js",
     "html_url": "https://github.com/vercel/next.js",
     "description": "The React Framework",
-    "stars": 143895,
-    "forks": 32661,
+    "stars": 143927,
+    "forks": 32662,
     "language": "JavaScript"
   },
   {
     "full_name": "Chalarangelo/30-seconds-of-code",
     "html_url": "https://github.com/Chalarangelo/30-seconds-of-code",
     "description": "Coding articles to level up your development skills",
-    "stars": 129650,
-    "forks": 12505,
-    "language": "JavaScript"
-  },
-  {
-    "full_name": "nodejs/node",
-    "html_url": "https://github.com/nodejs/node",
-    "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-    "stars": 124130,
-    "forks": 37938,
+    "stars": 129657,
+    "forks": 12504,
     "language": "JavaScript"
   },
   {
     "full_name": "Leonxlnx/taste-skill",
     "html_url": "https://github.com/Leonxlnx/taste-skill",
     "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-    "stars": 124064,
-    "forks": 8395,
+    "stars": 124700,
+    "forks": 8445,
+    "language": "JavaScript"
+  },
+  {
+    "full_name": "nodejs/node",
+    "html_url": "https://github.com/nodejs/node",
+    "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+    "stars": 123921,
+    "forks": 37938,
     "language": "JavaScript"
   },
   {
     "full_name": "addyosmani/agent-skills",
     "html_url": "https://github.com/addyosmani/agent-skills",
     "description": "Production-grade engineering skills for AI coding agents.",
-    "stars": 121811,
-    "forks": 12671,
+    "stars": 122119,
+    "forks": 12707,
     "language": "JavaScript"
   },
   {
     "full_name": "mrdoob/three.js",
     "html_url": "https://github.com/mrdoob/three.js",
     "description": "JavaScript 3D Library.",
-    "stars": 119991,
-    "forks": 37123,
+    "stars": 120094,
+    "forks": 37127,
     "language": "JavaScript"
   },
   {
     "full_name": "axios/axios",
     "html_url": "https://github.com/axios/axios",
     "description": "Promise based HTTP client for the browser and node.js",
-    "stars": 109485,
-    "forks": 12155,
+    "stars": 109520,
+    "forks": 12161,
     "language": "JavaScript"
   },
   {
     "full_name": "react/create-react-app",
     "html_url": "https://github.com/react/create-react-app",
     "description": "Set up a modern web app by running one command.",
-    "stars": 103212,
-    "forks": 26807,
+    "stars": 103206,
+    "forks": 26799,
     "language": "JavaScript"
   },
   {
     "full_name": "tt-a1i/archify",
     "html_url": "https://github.com/tt-a1i/archify",
     "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-    "stars": 102100,
-    "forks": 6989,
+    "stars": 102537,
+    "forks": 7011,
     "language": "JavaScript"
   },
   {
     "full_name": "mui/material-ui",
     "html_url": "https://github.com/mui/material-ui",
     "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
-    "stars": 99434,
-    "forks": 32447,
+    "stars": 99435,
+    "forks": 32443,
     "language": "JavaScript"
   },
   {
     "full_name": "microsoft/Web-Dev-For-Beginners",
     "html_url": "https://github.com/microsoft/Web-Dev-For-Beginners",
     "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
-    "stars": 97213,
-    "forks": 16199,
+    "stars": 97218,
+    "forks": 16201,
     "language": "JavaScript"
   },
   {
     "full_name": "louislam/uptime-kuma",
     "html_url": "https://github.com/louislam/uptime-kuma",
     "description": "A fancy self-hosted monitoring tool",
-    "stars": 95096,
-    "forks": 8894,
+    "stars": 95134,
+    "forks": 8903,
     "language": "JavaScript"
   },
   {
     "full_name": "ryanmcdermott/clean-code-javascript",
     "html_url": "https://github.com/ryanmcdermott/clean-code-javascript",
     "description": "Clean Code concepts adapted for JavaScript",
-    "stars": 94681,
-    "forks": 12484,
+    "stars": 94682,
+    "forks": 12486,
     "language": "JavaScript"
   },
   {
     "full_name": "Ebony-Vinyl/dsh-our-free-model",
     "html_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
     "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-    "stars": 92146,
-    "forks": 2618,
+    "stars": 92940,
+    "forks": 2646,
     "language": "JavaScript"
   },
   {
     "full_name": "sveltejs/svelte",
     "html_url": "https://github.com/sveltejs/svelte",
     "description": "web development for the rest of us",
-    "stars": 90095,
-    "forks": 5992,
+    "stars": 90163,
+    "forks": 5995,
     "language": "JavaScript"
   },
   {
     "full_name": "career-ops-hq/career-ops",
     "html_url": "https://github.com/career-ops-hq/career-ops",
     "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
-    "stars": 85915,
-    "forks": 15690,
+    "stars": 86178,
+    "forks": 15729,
     "language": "JavaScript"
   },
   {
     "full_name": "cloudflare/security-audit-skill",
     "html_url": "https://github.com/cloudflare/security-audit-skill",
     "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-    "stars": 81085,
-    "forks": 5521,
+    "stars": 81649,
+    "forks": 5562,
     "language": "JavaScript"
   },
   {
     "full_name": "anuraghazra/github-readme-stats",
     "html_url": "https://github.com/anuraghazra/github-readme-stats",
     "description": ":zap: Dynamically generated stats for your github readmes",
-    "stars": 79846,
-    "forks": 38294,
+    "stars": 79845,
+    "forks": 38308,
     "language": "JavaScript"
   },
   {
     "full_name": "FortAwesome/Font-Awesome",
     "html_url": "https://github.com/FortAwesome/Font-Awesome",
     "description": "The iconic SVG, font, and CSS toolkit",
-    "stars": 77070,
-    "forks": 12139,
+    "stars": 77072,
+    "forks": 12138,
     "language": "JavaScript"
   },
   {
     "full_name": "typicode/json-server",
     "html_url": "https://github.com/typicode/json-server",
     "description": "Get a full fake REST API with zero coding in less than 30 seconds (seriously)",
-    "stars": 75744,
-    "forks": 7248,
+    "stars": 75743,
+    "forks": 7246,
     "language": "JavaScript"
   },
   {
     "full_name": "juliangarnier/anime",
     "html_url": "https://github.com/juliangarnier/anime",
     "description": "JavaScript animation engine",
-    "stars": 75322,
-    "forks": 5138,
+    "stars": 75430,
+    "forks": 5143,
     "language": "JavaScript"
   },
   {
     "full_name": "hakimel/reveal.js",
     "html_url": "https://github.com/hakimel/reveal.js",
     "description": "The HTML Presentation Framework",
-    "stars": 72655,
+    "stars": 72660,
     "forks": 17009,
     "language": "JavaScript"
   }
