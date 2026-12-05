@@ -3,111 +3,111 @@
     "full_name": "awesome-selfhosted/awesome-selfhosted",
     "html_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
     "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
-    "stars": 342951,
-    "forks": 16039,
+    "stars": 343308,
+    "forks": 16049,
     "language": "-"
   },
   {
     "full_name": "n8n-io/n8n",
     "html_url": "https://github.com/n8n-io/n8n",
     "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-    "stars": 213050,
-    "forks": 61741,
+    "stars": 213150,
+    "forks": 61755,
     "language": "TypeScript"
   },
   {
     "full_name": "Significant-Gravitas/AutoGPT",
     "html_url": "https://github.com/Significant-Gravitas/AutoGPT",
     "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-    "stars": 188275,
-    "forks": 45808,
+    "stars": 188285,
+    "forks": 45811,
     "language": "Python"
   },
   {
     "full_name": "open-webui/open-webui",
     "html_url": "https://github.com/open-webui/open-webui",
     "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-    "stars": 160176,
-    "forks": 23237,
+    "stars": 160272,
+    "forks": 23254,
     "language": "Svelte"
   },
   {
     "full_name": "immich-app/immich",
     "html_url": "https://github.com/immich-app/immich",
     "description": "High performance self-hosted photo and video management solution.",
-    "stars": 120818,
-    "forks": 7761,
+    "stars": 120881,
+    "forks": 7776,
     "language": "TypeScript"
   },
   {
     "full_name": "Stirling-Tools/Stirling-PDF",
     "html_url": "https://github.com/Stirling-Tools/Stirling-PDF",
     "description": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
-    "stars": 98050,
-    "forks": 9336,
+    "stars": 98160,
+    "forks": 9349,
     "language": "TypeScript"
   },
   {
     "full_name": "louislam/uptime-kuma",
     "html_url": "https://github.com/louislam/uptime-kuma",
     "description": "A fancy self-hosted monitoring tool",
-    "stars": 95179,
-    "forks": 8906,
+    "stars": 95223,
+    "forks": 8921,
     "language": "JavaScript"
   },
   {
     "full_name": "netdata/netdata",
     "html_url": "https://github.com/netdata/netdata",
     "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-    "stars": 81771,
-    "forks": 6751,
+    "stars": 81782,
+    "forks": 6752,
     "language": "Go"
   },
   {
     "full_name": "unslothai/unsloth",
     "html_url": "https://github.com/unslothai/unsloth",
     "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-    "stars": 80716,
-    "forks": 7560,
+    "stars": 80940,
+    "forks": 7582,
     "language": "Python"
   },
   {
     "full_name": "coollabsio/coolify",
     "html_url": "https://github.com/coollabsio/coolify",
     "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
-    "stars": 67641,
-    "forks": 6203,
+    "stars": 67815,
+    "forks": 6218,
     "language": "PHP"
   },
   {
     "full_name": "usememos/memos",
     "html_url": "https://github.com/usememos/memos",
     "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
-    "stars": 64867,
-    "forks": 5032,
+    "stars": 64895,
+    "forks": 5037,
     "language": "TypeScript"
   },
   {
     "full_name": "go-gitea/gitea",
     "html_url": "https://github.com/go-gitea/gitea",
     "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
-    "stars": 59451,
-    "forks": 7464,
+    "stars": 59479,
+    "forks": 7468,
     "language": "Go"
   },
   {
     "full_name": "appwrite/appwrite",
     "html_url": "https://github.com/appwrite/appwrite",
     "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
-    "stars": 58822,
-    "forks": 5924,
+    "stars": 58859,
+    "forks": 5925,
     "language": "TypeScript"
   },
   {
     "full_name": "pathwaycom/serviette",
     "html_url": "https://github.com/pathwaycom/serviette",
     "description": "A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. Built on Pathway.",
-    "stars": 58643,
+    "stars": 58630,
     "forks": 1535,
     "language": "Python"
   },
@@ -115,79 +115,79 @@
     "full_name": "QuantumNous/new-api",
     "html_url": "https://github.com/QuantumNous/new-api",
     "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
-    "stars": 52979,
-    "forks": 12986,
+    "stars": 53033,
+    "forks": 13013,
     "language": "Go"
   },
   {
     "full_name": "ClickHouse/ClickHouse",
     "html_url": "https://github.com/ClickHouse/ClickHouse",
     "description": "ClickHouse® is a real-time analytics database management system",
-    "stars": 51340,
-    "forks": 9366,
+    "stars": 51376,
+    "forks": 9378,
     "language": "C++"
   },
   {
     "full_name": "HKUDS/nanobot",
     "html_url": "https://github.com/HKUDS/nanobot",
     "description": "Your lightweight open-source personal agent.",
-    "stars": 50535,
-    "forks": 8799,
+    "stars": 50558,
+    "forks": 8803,
     "language": "Python"
   },
   {
     "full_name": "gogs/gogs",
     "html_url": "https://github.com/gogs/gogs",
     "description": "The painless way to host your own Git service",
-    "stars": 48027,
-    "forks": 5075,
+    "stars": 48028,
+    "forks": 5078,
     "language": "Go"
   },
   {
     "full_name": "LibreChat-AI/LibreChat",
     "html_url": "https://github.com/LibreChat-AI/LibreChat",
     "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
-    "stars": 47810,
-    "forks": 9863,
+    "stars": 47853,
+    "forks": 9872,
     "language": "TypeScript"
   },
   {
     "full_name": "siyuan-note/siyuan",
     "html_url": "https://github.com/siyuan-note/siyuan",
     "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
-    "stars": 47525,
-    "forks": 3154,
+    "stars": 47538,
+    "forks": 3152,
     "language": "TypeScript"
   },
   {
     "full_name": "janhq/jan",
     "html_url": "https://github.com/janhq/jan",
     "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
-    "stars": 46384,
-    "forks": 3318,
+    "stars": 46437,
+    "forks": 3325,
     "language": "Rust"
   },
   {
     "full_name": "reactive-resume/reactive-resume",
     "html_url": "https://github.com/reactive-resume/reactive-resume",
     "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
-    "stars": 46346,
-    "forks": 4997,
+    "stars": 46385,
+    "forks": 4999,
     "language": "TypeScript"
   },
   {
     "full_name": "ToolJet/ToolJet",
     "html_url": "https://github.com/ToolJet/ToolJet",
     "description": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀",
-    "stars": 41349,
-    "forks": 5525,
+    "stars": 41359,
+    "forks": 5528,
     "language": "HTML"
   },
   {
     "full_name": "appsmithorg/appsmith",
     "html_url": "https://github.com/appsmithorg/appsmith",
     "description": "Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API.",
-    "stars": 41343,
+    "stars": 41346,
     "forks": 4869,
     "language": "TypeScript"
   },
@@ -196,47 +196,47 @@
     "html_url": "https://github.com/photoprism/photoprism",
     "description": "AI-Powered Photos App 🌈💎✨",
     "stars": 40509,
-    "forks": 2349,
+    "forks": 2351,
     "language": "Go"
   },
   {
     "full_name": "TriliumNext/Trilium",
     "html_url": "https://github.com/TriliumNext/Trilium",
     "description": "Build your personal knowledge base with Trilium Notes",
-    "stars": 39262,
-    "forks": 2662,
+    "stars": 39288,
+    "forks": 2664,
     "language": "TypeScript"
   },
   {
     "full_name": "Dokploy/dokploy",
     "html_url": "https://github.com/Dokploy/dokploy",
     "description": "Open Source Alternative to Vercel, Netlify and Heroku.",
-    "stars": 38881,
-    "forks": 3221,
+    "stars": 38902,
+    "forks": 3228,
     "language": "TypeScript"
-  },
-  {
-    "full_name": "glanceapp/glance",
-    "html_url": "https://github.com/glanceapp/glance",
-    "description": "A self-hosted dashboard that puts all your feeds in one place",
-    "stars": 38484,
-    "forks": 1539,
-    "language": "Go"
   },
   {
     "full_name": "agentscope-ai/QwenPaw",
     "html_url": "https://github.com/agentscope-ai/QwenPaw",
     "description": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.",
-    "stars": 38468,
-    "forks": 3337,
+    "stars": 38507,
+    "forks": 3341,
     "language": "Python"
+  },
+  {
+    "full_name": "glanceapp/glance",
+    "html_url": "https://github.com/glanceapp/glance",
+    "description": "A self-hosted dashboard that puts all your feeds in one place",
+    "stars": 38498,
+    "forks": 1542,
+    "language": "Go"
   },
   {
     "full_name": "khoj-ai/khoj",
     "html_url": "https://github.com/khoj-ai/khoj",
     "description": "Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.",
-    "stars": 38337,
-    "forks": 2576,
+    "stars": 38354,
+    "forks": 2579,
     "language": "Python"
   }
 ]
