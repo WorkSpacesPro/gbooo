@@ -3,8 +3,8 @@
     "full_name": "HKUDS/DeepTutor",
     "html_url": "https://github.com/HKUDS/DeepTutor",
     "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
-    "stars": 65689,
-    "forks": 7899,
+    "stars": 65850,
+    "forks": 7925,
     "language": "Python"
   },
   {
@@ -19,16 +19,16 @@
     "full_name": "voidcosmos/npkill",
     "html_url": "https://github.com/voidcosmos/npkill",
     "description": "Easily find and remove old and heavy node_modules 📦, artifacts, caches and dev leftovers 🧹",
-    "stars": 9791,
-    "forks": 271,
+    "stars": 9798,
+    "forks": 272,
     "language": "TypeScript"
   },
   {
     "full_name": "FlorianBruniaux/claude-code-ultimate-guide",
     "html_url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
     "description": "The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.",
-    "stars": 7619,
-    "forks": 946,
+    "stars": 7631,
+    "forks": 949,
     "language": "Python"
   },
   {
@@ -43,7 +43,7 @@
     "full_name": "unhappychoice/gitlogue",
     "html_url": "https://github.com/unhappychoice/gitlogue",
     "description": "A cinematic Git commit replay tool for the terminal, turning your Git history into a living, animated story.",
-    "stars": 5299,
+    "stars": 5301,
     "forks": 126,
     "language": "Rust"
   }
