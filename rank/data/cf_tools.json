@@ -4,7 +4,7 @@
     "html_url": "https://github.com/miantiao-me/Sink",
     "description": "⚡ A Simple, Speedy, Secure, and Serverless Link Shortener with Analytics, Running Entirely on Cloudflare.",
     "stars": 7321,
-    "forks": 5463,
+    "forks": 5465,
     "language": "TypeScript"
   },
   {
@@ -35,7 +35,7 @@
     "full_name": "shivamanupadi/traks",
     "html_url": "https://github.com/shivamanupadi/traks",
     "description": "Self-hosted, privacy-friendly web analytics that deploys into your own Cloudflare account in two minutes. Free forever, MIT.",
-    "stars": 352,
+    "stars": 353,
     "forks": 29,
     "language": "TypeScript"
   },
@@ -67,7 +67,7 @@
     "full_name": "qiayue/pvuv.ai",
     "html_url": "https://github.com/qiayue/pvuv.ai",
     "description": "PVUV.ai : Privacy-friendly, self-hosted web analytics with built-in invalid-traffic detection and AdSense protection. Runs on Cloudflare Workers + D1.",
-    "stars": 152,
+    "stars": 153,
     "forks": 71,
     "language": "TypeScript"
   },

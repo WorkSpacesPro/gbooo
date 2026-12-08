@@ -2,9 +2,9 @@
   {
     "full_name": "HKUDS/DeepTutor",
     "html_url": "https://github.com/HKUDS/DeepTutor",
-    "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
-    "stars": 66084,
-    "forks": 7948,
+    "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.",
+    "stars": 66402,
+    "forks": 7984,
     "language": "Python"
   },
   {
@@ -19,23 +19,23 @@
     "full_name": "voidcosmos/npkill",
     "html_url": "https://github.com/voidcosmos/npkill",
     "description": "Easily find and remove old and heavy node_modules 📦, artifacts, caches and dev leftovers 🧹",
-    "stars": 9806,
-    "forks": 274,
+    "stars": 9813,
+    "forks": 275,
     "language": "TypeScript"
   },
   {
     "full_name": "FlorianBruniaux/claude-code-ultimate-guide",
     "html_url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
     "description": "The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.",
-    "stars": 7637,
-    "forks": 953,
+    "stars": 7649,
+    "forks": 952,
     "language": "Python"
   },
   {
     "full_name": "mixn/carbon-now-cli",
     "html_url": "https://github.com/mixn/carbon-now-cli",
     "description": "🎨 Beautiful images of your code — from right inside your terminal.",
-    "stars": 6035,
+    "stars": 6036,
     "forks": 125,
     "language": "TypeScript"
   },
@@ -43,7 +43,7 @@
     "full_name": "unhappychoice/gitlogue",
     "html_url": "https://github.com/unhappychoice/gitlogue",
     "description": "A cinematic Git commit replay tool for the terminal, turning your Git history into a living, animated story.",
-    "stars": 5302,
+    "stars": 5304,
     "forks": 125,
     "language": "Rust"
   }

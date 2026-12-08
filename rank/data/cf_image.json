@@ -3,32 +3,32 @@
     "full_name": "Molunerfinn/PicGo",
     "html_url": "https://github.com/Molunerfinn/PicGo",
     "description": ":rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services  (S3, GitHub, Cloudflare R2, Imgur, Aliyun OSS...). Paste, upload, done.",
-    "stars": 27546,
-    "forks": 2337,
+    "stars": 27552,
+    "forks": 2338,
     "language": "TypeScript"
   },
   {
     "full_name": "MarSeventh/CloudFlare-ImgBed",
     "html_url": "https://github.com/MarSeventh/CloudFlare-ImgBed",
     "description": "🏖️ A serverless, open-source file hosting solution built on Cloudflare. Supports image hosting, secure file storage, and personal cloud drive capabilities.",
-    "stars": 7023,
-    "forks": 8985,
+    "stars": 7027,
+    "forks": 8994,
     "language": "JavaScript"
   },
   {
     "full_name": "cf-pages/Telegraph-Image",
     "html_url": "https://github.com/cf-pages/Telegraph-Image",
     "description": "Image Hosting solution, Flickr/imgur alternative, make it easy for users to share their images. Using Cloudflare Pages and Telegraph.",
-    "stars": 4710,
-    "forks": 8825,
+    "stars": 4711,
+    "forks": 8826,
     "language": "HTML"
   },
   {
     "full_name": "elliothux/open-compute",
     "html_url": "https://github.com/elliothux/open-compute",
     "description": "Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vectorize、AI Search、Artifacts、Static Assets、Service Bindings、Dynamic Workers、LogTail、Gateway in one Rust binary.",
-    "stars": 4673,
-    "forks": 340,
+    "stars": 4669,
+    "forks": 338,
     "language": "Rust"
   },
   {
@@ -51,15 +51,15 @@
     "full_name": "vikiboss/r2-web",
     "html_url": "https://github.com/vikiboss/r2-web",
     "description": "📁 轻盈优雅的 Web 原生 Cloudflare R2 桶文件管理器，一切皆在浏览器中完成。 \\| 📁 A lightweight, elegant, pure-browser Cloudflare R2 file manager. Everything happens right in your browser.",
-    "stars": 508,
-    "forks": 108,
+    "stars": 509,
+    "forks": 109,
     "language": "JavaScript"
   },
   {
     "full_name": "RoseKhlifa/Image-Studio",
     "html_url": "https://github.com/RoseKhlifa/Image-Studio",
     "description": "开源image2调用图像生成/编辑桌面客户端 · SSE 流式保活,兼容 Cloudflare 524/504 超时截断 · Wails (Go + React/TS) ·   数据 100% 本地",
-    "stars": 499,
+    "stars": 500,
     "forks": 54,
     "language": "Go"
   },
@@ -132,7 +132,7 @@
     "html_url": "https://github.com/roimdev/roim-picx",
     "description": "A free image hosting application based on Cloudflare's Worker, R2, Pages, and D1 architectures.一款基于 Cloudflare 的 Worker、R2、Pages、D1 实现的免费图床应用",
     "stars": 301,
-    "forks": 316,
+    "forks": 315,
     "language": "Vue"
   },
   {
@@ -147,8 +147,8 @@
     "full_name": "KJGX66F/unikraft-xray-node",
     "html_url": "https://github.com/KJGX66F/unikraft-xray-node",
     "description": "Unikraft Cloud xray VLESS node: WS primary + XHTTP backup, direct + Cloudflare dual links. GitHub Actions builds the image to GHCR; fork and build your own.",
-    "stars": 249,
-    "forks": 466,
+    "stars": 250,
+    "forks": 468,
     "language": "Shell"
   },
   {
@@ -163,7 +163,7 @@
     "full_name": "Defiabell/shotsync",
     "html_url": "https://github.com/Defiabell/shotsync",
     "description": "Self-hosted cross-device image & text pool on Cloudflare's free tier (Worker + R2). PWA client, no app install, signed share links.",
-    "stars": 217,
+    "stars": 218,
     "forks": 14,
     "language": "TypeScript"
   },
