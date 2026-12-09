@@ -3,8 +3,8 @@
     "full_name": "miantiao-me/Sink",
     "html_url": "https://github.com/miantiao-me/Sink",
     "description": "⚡ A Simple, Speedy, Secure, and Serverless Link Shortener with Analytics, Running Entirely on Cloudflare.",
-    "stars": 7321,
-    "forks": 5465,
+    "stars": 7326,
+    "forks": 5475,
     "language": "TypeScript"
   },
   {
@@ -19,7 +19,7 @@
     "full_name": "RavelloH/InsightFlare",
     "html_url": "https://github.com/RavelloH/InsightFlare",
     "description": "A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.",
-    "stars": 781,
+    "stars": 785,
     "forks": 20,
     "language": "TypeScript"
   },
@@ -28,14 +28,14 @@
     "html_url": "https://github.com/TangSY/edge-next-starter",
     "description": "An out‑of‑the‑box Next.js + Cloudflare full‑stack starter integrating Edge Runtime, D1 database, R2 storage, KV cache, Analytics Engine hooks, and a complete CI/CD pipeline.一个开箱即用的 Next.js + Cloudflare 全栈项目模板，集成 Edge Runtime、D1 数据库、R2 存储和完整的 CI/CD 流程。",
     "stars": 476,
-    "forks": 102,
+    "forks": 103,
     "language": "TypeScript"
   },
   {
     "full_name": "shivamanupadi/traks",
     "html_url": "https://github.com/shivamanupadi/traks",
     "description": "Self-hosted, privacy-friendly web analytics that deploys into your own Cloudflare account in two minutes. Free forever, MIT.",
-    "stars": 353,
+    "stars": 354,
     "forks": 29,
     "language": "TypeScript"
   },
@@ -51,7 +51,7 @@
     "full_name": "SukkaW/cloudflare-workers-async-google-analytics",
     "html_url": "https://github.com/SukkaW/cloudflare-workers-async-google-analytics",
     "description": ":cloud: The Cloudflare Workers implementation of an async Google Analytics",
-    "stars": 220,
+    "stars": 219,
     "forks": 30,
     "language": "JavaScript"
   },
@@ -67,8 +67,8 @@
     "full_name": "qiayue/pvuv.ai",
     "html_url": "https://github.com/qiayue/pvuv.ai",
     "description": "PVUV.ai : Privacy-friendly, self-hosted web analytics with built-in invalid-traffic detection and AdSense protection. Runs on Cloudflare Workers + D1.",
-    "stars": 153,
-    "forks": 71,
+    "stars": 158,
+    "forks": 73,
     "language": "TypeScript"
   },
   {

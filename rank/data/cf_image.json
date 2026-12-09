@@ -3,24 +3,24 @@
     "full_name": "Molunerfinn/PicGo",
     "html_url": "https://github.com/Molunerfinn/PicGo",
     "description": ":rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services  (S3, GitHub, Cloudflare R2, Imgur, Aliyun OSS...). Paste, upload, done.",
-    "stars": 27552,
-    "forks": 2338,
+    "stars": 27558,
+    "forks": 2339,
     "language": "TypeScript"
   },
   {
     "full_name": "MarSeventh/CloudFlare-ImgBed",
     "html_url": "https://github.com/MarSeventh/CloudFlare-ImgBed",
     "description": "🏖️ A serverless, open-source file hosting solution built on Cloudflare. Supports image hosting, secure file storage, and personal cloud drive capabilities.",
-    "stars": 7027,
-    "forks": 8994,
+    "stars": 7041,
+    "forks": 9012,
     "language": "JavaScript"
   },
   {
     "full_name": "cf-pages/Telegraph-Image",
     "html_url": "https://github.com/cf-pages/Telegraph-Image",
     "description": "Image Hosting solution, Flickr/imgur alternative, make it easy for users to share their images. Using Cloudflare Pages and Telegraph.",
-    "stars": 4711,
-    "forks": 8826,
+    "stars": 4713,
+    "forks": 8828,
     "language": "HTML"
   },
   {
@@ -43,7 +43,7 @@
     "full_name": "0-RTT/telegraph",
     "html_url": "https://github.com/0-RTT/telegraph",
     "description": "基于 Cloudflare Worker 和 Pages 的图床/视频床/文件床，轻松实现无服务器部署！",
-    "stars": 1083,
+    "stars": 1084,
     "forks": 366,
     "language": "JavaScript"
   },
@@ -59,7 +59,7 @@
     "full_name": "RoseKhlifa/Image-Studio",
     "html_url": "https://github.com/RoseKhlifa/Image-Studio",
     "description": "开源image2调用图像生成/编辑桌面客户端 · SSE 流式保活,兼容 Cloudflare 524/504 超时截断 · Wails (Go + React/TS) ·   数据 100% 本地",
-    "stars": 500,
+    "stars": 502,
     "forks": 54,
     "language": "Go"
   },
@@ -75,7 +75,7 @@
     "full_name": "yusukebe/r2-image-worker",
     "html_url": "https://github.com/yusukebe/r2-image-worker",
     "description": "Store and Deliver images with R2 backend Cloudflare Workers.",
-    "stars": 396,
+    "stars": 397,
     "forks": 37,
     "language": "TypeScript"
   },
@@ -84,7 +84,7 @@
     "html_url": "https://github.com/miantiao-me/cloudflare-worker-image",
     "description": "使用 Cloudflare Worker + Container 处理图片, 依赖 Photon，支持缩放、剪裁、水印、滤镜等功能。",
     "stars": 381,
-    "forks": 72,
+    "forks": 71,
     "language": "Rust"
   },
   {
@@ -116,7 +116,7 @@
     "html_url": "https://github.com/saurav-z/free-image-generation-api",
     "description": "Free AI Image Generation API using Cloudflare Workers",
     "stars": 329,
-    "forks": 134,
+    "forks": 136,
     "language": "HTML"
   },
   {
@@ -139,7 +139,7 @@
     "full_name": "kritihq/kriti-images",
     "html_url": "https://github.com/kritihq/kriti-images",
     "description": "Transform & Optimise images (Cloudflare Images alternative)",
-    "stars": 270,
+    "stars": 271,
     "forks": 14,
     "language": "Go"
   },
@@ -147,16 +147,16 @@
     "full_name": "KJGX66F/unikraft-xray-node",
     "html_url": "https://github.com/KJGX66F/unikraft-xray-node",
     "description": "Unikraft Cloud xray VLESS node: WS primary + XHTTP backup, direct + Cloudflare dual links. GitHub Actions builds the image to GHCR; fork and build your own.",
-    "stars": 250,
-    "forks": 468,
+    "stars": 251,
+    "forks": 469,
     "language": "Shell"
   },
   {
     "full_name": "WuMingDao/zenith-image-generator",
     "html_url": "https://github.com/WuMingDao/zenith-image-generator",
     "description": "Modern AI image generator with multi-provider support (Gitee AI, HuggingFace, ModelScope), OpenAI-compatible API, token rotation, and one-click deployment to Cloudflare Pages.",
-    "stars": 224,
-    "forks": 122,
+    "stars": 225,
+    "forks": 123,
     "language": "TypeScript"
   },
   {
@@ -220,7 +220,7 @@
     "html_url": "https://github.com/iiop123/workers-image-hosting",
     "description": "cloudflare worker简易图床",
     "stars": 159,
-    "forks": 64,
+    "forks": 63,
     "language": "Vue"
   },
   {

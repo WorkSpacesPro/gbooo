@@ -3,8 +3,8 @@
     "full_name": "wasp-lang/open-saas",
     "html_url": "https://github.com/wasp-lang/open-saas",
     "description": "A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework.",
-    "stars": 16557,
-    "forks": 2002,
+    "stars": 16567,
+    "forks": 2003,
     "language": "MDX"
   },
   {
@@ -19,7 +19,7 @@
     "full_name": "thedevdojo/wave",
     "html_url": "https://github.com/thedevdojo/wave",
     "description": "Wave - The Software as a Service Starter Kit, designed to help you build the SAAS of your dreams 🚀 💰",
-    "stars": 6546,
+    "stars": 6545,
     "forks": 908,
     "language": "PHP"
   },
@@ -28,7 +28,7 @@
     "html_url": "https://github.com/boxyhq/saas-starter-kit",
     "description": "🔥 Enterprise SaaS Starter Kit - Kickstart your enterprise app development with the Next.js SaaS boilerplate 🚀",
     "stars": 4973,
-    "forks": 1248,
+    "forks": 1250,
     "language": "TypeScript"
   },
   {
@@ -36,22 +36,22 @@
     "html_url": "https://github.com/async-labs/saas",
     "description": "Build your own SaaS business with SaaS boilerplate. Productive stack: React, Material-UI, Next, MobX, WebSockets, Express, Node, Mongoose, MongoDB. Written with TypeScript.",
     "stars": 4536,
-    "forks": 742,
+    "forks": 743,
     "language": "TypeScript"
   },
   {
     "full_name": "nextify-limited/saasfly",
     "html_url": "https://github.com/nextify-limited/saasfly",
     "description": "Your Next SaaS Template or Boilerplate ! A magic trip start with `bun create saasfly` . The more stars, the more surprises",
-    "stars": 2966,
-    "forks": 431,
+    "stars": 2967,
+    "forks": 432,
     "language": "TypeScript"
   },
   {
     "full_name": "scosman/CMSaasStarter",
     "html_url": "https://github.com/scosman/CMSaasStarter",
     "description": "A modern SaaS template/boilerplate built with SvelteKit, Tailwind, and Supabase. Includes marketing page, blog, subscriptions, auth, user dashboard, user settings, pricing page, and more.",
-    "stars": 2373,
+    "stars": 2374,
     "forks": 469,
     "language": "Svelte"
   },
@@ -59,8 +59,8 @@
     "full_name": "EinGuterWaran/awesome-opensource-boilerplates",
     "html_url": "https://github.com/EinGuterWaran/awesome-opensource-boilerplates",
     "description": "A curated list of production-ready and free SaaS boilerplates and starter templates. Build your next software-as-a-service project with battle-tested open source foundations.",
-    "stars": 2026,
-    "forks": 170,
+    "stars": 2028,
+    "forks": 171,
     "language": "-"
   }
 ]
