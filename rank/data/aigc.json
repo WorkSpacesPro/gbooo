@@ -3,39 +3,39 @@
     "full_name": "AUTOMATIC1111/stable-diffusion-webui",
     "html_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
     "description": "Stable Diffusion web UI",
-    "stars": 165424,
-    "forks": 30942,
+    "stars": 165425,
+    "forks": 30938,
     "language": "Python"
   },
   {
     "full_name": "Comfy-Org/ComfyUI",
     "html_url": "https://github.com/Comfy-Org/ComfyUI",
     "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-    "stars": 150768,
-    "forks": 18073,
+    "stars": 150905,
+    "forks": 18101,
     "language": "Python"
   },
   {
     "full_name": "OpenMontageInc/OpenMontage",
     "html_url": "https://github.com/OpenMontageInc/OpenMontage",
     "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
-    "stars": 86824,
-    "forks": 11893,
+    "stars": 87020,
+    "forks": 11930,
     "language": "Python"
   },
   {
     "full_name": "unslothai/unsloth",
     "html_url": "https://github.com/unslothai/unsloth",
     "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-    "stars": 83135,
-    "forks": 7995,
+    "stars": 83329,
+    "forks": 8022,
     "language": "Python"
   },
   {
     "full_name": "mudler/LocalAI",
     "html_url": "https://github.com/mudler/LocalAI",
     "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
-    "stars": 50797,
+    "stars": 50814,
     "forks": 4685,
     "language": "Go"
   },
@@ -43,16 +43,16 @@
     "full_name": "huggingface/diffusers",
     "html_url": "https://github.com/huggingface/diffusers",
     "description": "🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch.",
-    "stars": 35083,
-    "forks": 7559,
+    "stars": 35088,
+    "forks": 7561,
     "language": "Python"
   },
   {
     "full_name": "invoke-ai/InvokeAI",
     "html_url": "https://github.com/invoke-ai/InvokeAI",
     "description": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.",
-    "stars": 29315,
-    "forks": 3158,
+    "stars": 29326,
+    "forks": 3164,
     "language": "TypeScript"
   },
   {
@@ -67,31 +67,31 @@
     "full_name": "camenduru/stable-diffusion-webui-colab",
     "html_url": "https://github.com/camenduru/stable-diffusion-webui-colab",
     "description": "stable diffusion webui colab",
-    "stars": 15878,
-    "forks": 2596,
+    "stars": 15875,
+    "forks": 2595,
     "language": "Jupyter Notebook"
   },
   {
     "full_name": "openvinotoolkit/openvino",
     "html_url": "https://github.com/openvinotoolkit/openvino",
     "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-    "stars": 13842,
-    "forks": 3959,
+    "stars": 13843,
+    "forks": 3965,
     "language": "C++"
   },
   {
     "full_name": "divamgupta/diffusionbee-stable-diffusion-ui",
     "html_url": "https://github.com/divamgupta/diffusionbee-stable-diffusion-ui",
     "description": "Diffusion Bee is the easiest way to run Stable Diffusion locally on your M1 Mac. Comes with a one-click installer. No dependencies or technical knowledge needed.",
-    "stars": 13593,
-    "forks": 726,
+    "stars": 13595,
+    "forks": 727,
     "language": "JavaScript"
   },
   {
     "full_name": "hua1995116/awesome-ai-painting",
     "html_url": "https://github.com/hua1995116/awesome-ai-painting",
     "description": "AI绘画资料合集（包含国内外可使用平台、使用教程、参数教程、部署教程、业界新闻等等） Stable diffusion、AnimateDiff、Stable Cascade 、Stable SDXL Turbo",
-    "stars": 11760,
+    "stars": 11759,
     "forks": 956,
     "language": "-"
   },
@@ -99,7 +99,7 @@
     "full_name": "Acly/krita-ai-diffusion",
     "html_url": "https://github.com/Acly/krita-ai-diffusion",
     "description": "Streamlined interface for generating images with AI in Krita. Inpaint and outpaint with optional text prompt, no tweaking required.",
-    "stars": 11012,
+    "stars": 11022,
     "forks": 676,
     "language": "Python"
   },
@@ -115,8 +115,8 @@
     "full_name": "LykosAI/StabilityMatrix",
     "html_url": "https://github.com/LykosAI/StabilityMatrix",
     "description": "Multi-Platform Package Manager for Stable Diffusion",
-    "stars": 9125,
-    "forks": 636,
+    "stars": 9127,
+    "forks": 637,
     "language": "C#"
   },
   {
@@ -136,43 +136,51 @@
     "language": "Python"
   },
   {
-    "full_name": "carson-katri/dream-textures",
-    "html_url": "https://github.com/carson-katri/dream-textures",
-    "description": "Stable Diffusion built-in to Blender",
-    "stars": 8295,
-    "forks": 440,
-    "language": "Python"
-  },
-  {
     "full_name": "leejet/stable-diffusion.cpp",
     "html_url": "https://github.com/leejet/stable-diffusion.cpp",
     "description": "Diffusion model(SD,Flux,Wan,Qwen Image,Z-Image,Minimax H3,...) inference in pure C/C++",
-    "stars": 8283,
-    "forks": 1044,
+    "stars": 8302,
+    "forks": 1045,
     "language": "C++"
+  },
+  {
+    "full_name": "carson-katri/dream-textures",
+    "html_url": "https://github.com/carson-katri/dream-textures",
+    "description": "Stable Diffusion built-in to Blender",
+    "stars": 8299,
+    "forks": 440,
+    "language": "Python"
   },
   {
     "full_name": "ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO",
     "html_url": "https://github.com/ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO",
     "description": "我的 ComfyUI 工作流合集 \\| My ComfyUI workflows collection",
-    "stars": 8020,
-    "forks": 740,
+    "stars": 8026,
+    "forks": 739,
     "language": "-"
   },
   {
     "full_name": "MochiDiffusion/MochiDiffusion",
     "html_url": "https://github.com/MochiDiffusion/MochiDiffusion",
     "description": "Run Stable Diffusion on Mac natively",
-    "stars": 7982,
+    "stars": 7980,
     "forks": 363,
     "language": "Swift"
+  },
+  {
+    "full_name": "PurpleDoubleD/locally-uncensored",
+    "html_url": "https://github.com/PurpleDoubleD/locally-uncensored",
+    "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+    "stars": 7937,
+    "forks": 1117,
+    "language": "TypeScript"
   },
   {
     "full_name": "TheLastBen/fast-stable-diffusion",
     "html_url": "https://github.com/TheLastBen/fast-stable-diffusion",
     "description": "fast-stable-diffusion + DreamBooth",
-    "stars": 7909,
-    "forks": 1360,
+    "stars": 7908,
+    "forks": 1358,
     "language": "Python"
   },
   {
@@ -195,7 +203,7 @@
     "full_name": "vladmandic/sdnext",
     "html_url": "https://github.com/vladmandic/sdnext",
     "description": "SD.Next: All-in-one WebUI for AI generative image and video creation, captioning and processing",
-    "stars": 7396,
+    "stars": 7395,
     "forks": 585,
     "language": "Python"
   },
@@ -212,7 +220,7 @@
     "html_url": "https://github.com/AbdullahAlfaraj/Auto-Photoshop-StableDiffusion-Plugin",
     "description": "A user-friendly plug-in that makes it easy to generate stable diffusion images inside Photoshop using either Automatic or ComfyUI as a backend.",
     "stars": 7313,
-    "forks": 528,
+    "forks": 527,
     "language": "TypeScript"
   },
   {
@@ -224,18 +232,10 @@
     "language": "Shell"
   },
   {
-    "full_name": "PurpleDoubleD/locally-uncensored",
-    "html_url": "https://github.com/PurpleDoubleD/locally-uncensored",
-    "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-    "stars": 7021,
-    "forks": 1002,
-    "language": "TypeScript"
-  },
-  {
     "full_name": "mylxsw/aidea",
     "html_url": "https://github.com/mylxsw/aidea",
     "description": "An APP that integrates mainstream large language models and image generation models, built with Flutter, with fully open-source code.",
-    "stars": 6930,
+    "stars": 6929,
     "forks": 1036,
     "language": "Dart"
   }
