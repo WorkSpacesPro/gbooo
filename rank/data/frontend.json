@@ -3,39 +3,39 @@
     "full_name": "react/react",
     "html_url": "https://github.com/react/react",
     "description": "The library for web and native user interfaces.",
-    "stars": 252535,
-    "forks": 51911,
+    "stars": 252551,
+    "forks": 51956,
     "language": "JavaScript"
   },
   {
     "full_name": "vuejs/vue",
     "html_url": "https://github.com/vuejs/vue",
     "description": "This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core",
-    "stars": 211920,
-    "forks": 33627,
+    "stars": 211887,
+    "forks": 33606,
     "language": "TypeScript"
   },
   {
     "full_name": "Leonxlnx/taste-skill",
     "html_url": "https://github.com/Leonxlnx/taste-skill",
     "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-    "stars": 128261,
-    "forks": 8718,
+    "stars": 128597,
+    "forks": 8721,
     "language": "JavaScript"
   },
   {
     "full_name": "vitejs/vite",
     "html_url": "https://github.com/vitejs/vite",
     "description": "Next generation frontend tooling. It's fast!",
-    "stars": 84608,
-    "forks": 9371,
+    "stars": 84520,
+    "forks": 9360,
     "language": "TypeScript"
   },
   {
     "full_name": "typicode/json-server",
     "html_url": "https://github.com/typicode/json-server",
     "description": "Get a full fake REST API with zero coding in less than 30 seconds (seriously)",
-    "stars": 75744,
+    "stars": 75748,
     "forks": 7247,
     "language": "JavaScript"
   },
@@ -43,23 +43,23 @@
     "full_name": "thedaviddias/Front-End-Checklist",
     "html_url": "https://github.com/thedaviddias/Front-End-Checklist",
     "description": "🗂 The essential checklist for modern web development, for humans and AI agents",
-    "stars": 74979,
-    "forks": 6770,
+    "stars": 74991,
+    "forks": 6768,
     "language": "MDX"
   },
   {
     "full_name": "expo/expo",
     "html_url": "https://github.com/expo/expo",
     "description": "An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web.",
-    "stars": 54112,
-    "forks": 15524,
+    "stars": 54054,
+    "forks": 15564,
     "language": "TypeScript"
   },
   {
     "full_name": "ionic-team/ionic-framework",
     "html_url": "https://github.com/ionic-team/ionic-framework",
     "description": "A powerful cross-platform UI toolkit for building native-quality iOS, Android, and Progressive Web Apps with HTML, CSS, and JavaScript.",
-    "stars": 52795,
+    "stars": 52802,
     "forks": 13291,
     "language": "TypeScript"
   },
@@ -67,24 +67,24 @@
     "full_name": "GitHubDaily/GitHubDaily",
     "html_url": "https://github.com/GitHubDaily/GitHubDaily",
     "description": "坚持分享 GitHub 上高质量、有趣实用的开源技术教程、开发者工具、编程网站、技术资讯。A list cool, interesting projects of GitHub.",
-    "stars": 48670,
-    "forks": 4718,
+    "stars": 48671,
+    "forks": 4720,
     "language": "-"
   },
   {
     "full_name": "dypsilon/frontend-dev-bookmarks",
     "html_url": "https://github.com/dypsilon/frontend-dev-bookmarks",
     "description": "Manually curated collection of resources for frontend web developers.",
-    "stars": 48043,
-    "forks": 5144,
+    "stars": 48051,
+    "forks": 5145,
     "language": "-"
   },
   {
     "full_name": "LeCoupa/awesome-cheatsheets",
     "html_url": "https://github.com/LeCoupa/awesome-cheatsheets",
     "description": "👩‍💻👨‍💻 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single file.",
-    "stars": 46765,
-    "forks": 6678,
+    "stars": 46766,
+    "forks": 6676,
     "language": "JavaScript"
   },
   {
@@ -99,31 +99,31 @@
     "full_name": "CorentinTh/it-tools",
     "html_url": "https://github.com/CorentinTh/it-tools",
     "description": "Collection of handy online tools for developers, with great UX.",
-    "stars": 41480,
-    "forks": 5636,
+    "stars": 41485,
+    "forks": 5637,
     "language": "Vue"
   },
   {
     "full_name": "The-Vibe-Company/quivr",
     "html_url": "https://github.com/The-Vibe-Company/quivr",
     "description": "An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules.",
-    "stars": 39686,
-    "forks": 3722,
+    "stars": 39691,
+    "forks": 3723,
     "language": "Go"
   },
   {
     "full_name": "Dokploy/dokploy",
     "html_url": "https://github.com/Dokploy/dokploy",
     "description": "Open Source Alternative to Vercel, Netlify and Heroku.",
-    "stars": 39030,
-    "forks": 3260,
+    "stars": 39041,
+    "forks": 3263,
     "language": "TypeScript"
   },
   {
     "full_name": "mouredev/Hello-Python",
     "html_url": "https://github.com/mouredev/Hello-Python",
     "description": "Curso para aprender el lenguaje de programación Python desde cero y para principiantes. 100 clases, 44 horas en vídeo, código, proyectos y grupo de chat. Fundamentos, frontend, backend, testing, IA...",
-    "stars": 38237,
+    "stars": 38242,
     "forks": 2355,
     "language": "Python"
   },
@@ -131,7 +131,7 @@
     "full_name": "xitu/gold-miner",
     "html_url": "https://github.com/xitu/gold-miner",
     "description": "🥇掘金翻译计划，可能是世界最大最好的英译中技术社区，最懂读者和译者的翻译平台：",
-    "stars": 34371,
+    "stars": 34369,
     "forks": 4961,
     "language": "-"
   },
@@ -139,15 +139,15 @@
     "full_name": "ascoders/weekly",
     "html_url": "https://github.com/ascoders/weekly",
     "description": "前端精读周刊。帮你理解最前沿、实用的技术。",
-    "stars": 31724,
-    "forks": 3262,
+    "stars": 31726,
+    "forks": 3260,
     "language": "JavaScript"
   },
   {
     "full_name": "AllThingsSmitty/css-protips",
     "html_url": "https://github.com/AllThingsSmitty/css-protips",
     "description": "A collection of tips to help take your CSS skills pro. 🕹",
-    "stars": 30309,
+    "stars": 30313,
     "forks": 2190,
     "language": "-"
   },
@@ -155,7 +155,7 @@
     "full_name": "onlook-dev/onlook",
     "html_url": "https://github.com/onlook-dev/onlook",
     "description": "The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code.",
-    "stars": 28269,
+    "stars": 28284,
     "forks": 2238,
     "language": "TypeScript"
   },
@@ -187,7 +187,7 @@
     "full_name": "baidu/amis",
     "html_url": "https://github.com/baidu/amis",
     "description": "前端低代码框架，通过 JSON 配置就能生成各种页面。",
-    "stars": 18898,
+    "stars": 18897,
     "forks": 2739,
     "language": "TypeScript"
   },
@@ -195,15 +195,15 @@
     "full_name": "nhn/tui.editor",
     "html_url": "https://github.com/nhn/tui.editor",
     "description": "🍞📝 Markdown WYSIWYG Editor. GFM Standard + Chart & UML Extensible.",
-    "stars": 17978,
-    "forks": 1850,
+    "stars": 17977,
+    "forks": 1849,
     "language": "TypeScript"
   },
   {
     "full_name": "The-Cool-Coders/Project-Ideas-And-Resources",
     "html_url": "https://github.com/The-Cool-Coders/Project-Ideas-And-Resources",
     "description": "A Collection of application ideas that can be used to improve your coding skills ❤.",
-    "stars": 17424,
+    "stars": 17430,
     "forks": 1472,
     "language": "-"
   },
@@ -219,7 +219,7 @@
     "full_name": "zauberzeug/nicegui",
     "html_url": "https://github.com/zauberzeug/nicegui",
     "description": "Create web-based user interfaces with Python. The nice way.",
-    "stars": 16403,
+    "stars": 16404,
     "forks": 988,
     "language": "Python"
   },
@@ -227,7 +227,7 @@
     "full_name": "marko-js/marko",
     "html_url": "https://github.com/marko-js/marko",
     "description": "A declarative, HTML-based language that makes building web apps fun",
-    "stars": 14483,
+    "stars": 14484,
     "forks": 663,
     "language": "JavaScript"
   },
@@ -235,7 +235,7 @@
     "full_name": "mdbootstrap/TW-Elements",
     "html_url": "https://github.com/mdbootstrap/TW-Elements",
     "description": "𝙃𝙪𝙜𝙚 collection of Tailwind MIT licensed (free) components, sections and templates 😎",
-    "stars": 13194,
+    "stars": 13195,
     "forks": 1563,
     "language": "JavaScript"
   }
