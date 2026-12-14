@@ -3,23 +3,23 @@
     "full_name": "wasp-lang/open-saas",
     "html_url": "https://github.com/wasp-lang/open-saas",
     "description": "A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework.",
-    "stars": 16583,
-    "forks": 2005,
+    "stars": 16589,
+    "forks": 2004,
     "language": "MDX"
   },
   {
     "full_name": "ixartz/SaaS-Boilerplate",
     "html_url": "https://github.com/ixartz/SaaS-Boilerplate",
     "description": "🚀🎉📚 SaaS Boilerplate built with Next.js + Tailwind CSS + Shadcn UI + TypeScript. ⚡️ Full-stack React application with Auth, Multi-tenancy, Roles & Permissions, i18n, Landing Page, DB, Logging, Testing",
-    "stars": 7506,
-    "forks": 1338,
+    "stars": 7505,
+    "forks": 1335,
     "language": "TypeScript"
   },
   {
     "full_name": "thedevdojo/wave",
     "html_url": "https://github.com/thedevdojo/wave",
     "description": "Wave - The Software as a Service Starter Kit, designed to help you build the SAAS of your dreams 🚀 💰",
-    "stars": 6544,
+    "stars": 6543,
     "forks": 909,
     "language": "PHP"
   },
@@ -27,7 +27,7 @@
     "full_name": "boxyhq/saas-starter-kit",
     "html_url": "https://github.com/boxyhq/saas-starter-kit",
     "description": "🔥 Enterprise SaaS Starter Kit - Kickstart your enterprise app development with the Next.js SaaS boilerplate 🚀",
-    "stars": 4974,
+    "stars": 4973,
     "forks": 1251,
     "language": "TypeScript"
   },
@@ -36,7 +36,7 @@
     "html_url": "https://github.com/async-labs/saas",
     "description": "Build your own SaaS business with SaaS boilerplate. Productive stack: React, Material-UI, Next, MobX, WebSockets, Express, Node, Mongoose, MongoDB. Written with TypeScript.",
     "stars": 4536,
-    "forks": 743,
+    "forks": 744,
     "language": "TypeScript"
   },
   {
@@ -60,7 +60,7 @@
     "html_url": "https://github.com/EinGuterWaran/awesome-opensource-boilerplates",
     "description": "A curated list of production-ready and free SaaS boilerplates and starter templates. Build your next software-as-a-service project with battle-tested open source foundations.",
     "stars": 2030,
-    "forks": 172,
+    "forks": 175,
     "language": "-"
   }
 ]

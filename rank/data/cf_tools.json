@@ -3,8 +3,8 @@
     "full_name": "miantiao-me/Sink",
     "html_url": "https://github.com/miantiao-me/Sink",
     "description": "⚡ A Simple, Speedy, Secure, and Serverless Link Shortener with Analytics, Running Entirely on Cloudflare.",
-    "stars": 7337,
-    "forks": 5488,
+    "stars": 7338,
+    "forks": 5493,
     "language": "TypeScript"
   },
   {
@@ -12,14 +12,14 @@
     "html_url": "https://github.com/benvinegar/counterscale",
     "description": "Scalable web analytics you run yourself on Cloudflare",
     "stars": 2224,
-    "forks": 152,
+    "forks": 155,
     "language": "TypeScript"
   },
   {
     "full_name": "RavelloH/InsightFlare",
     "html_url": "https://github.com/RavelloH/InsightFlare",
     "description": "A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.",
-    "stars": 793,
+    "stars": 796,
     "forks": 21,
     "language": "TypeScript"
   },
@@ -27,7 +27,7 @@
     "full_name": "TangSY/edge-next-starter",
     "html_url": "https://github.com/TangSY/edge-next-starter",
     "description": "An out‑of‑the‑box Next.js + Cloudflare full‑stack starter integrating Edge Runtime, D1 database, R2 storage, KV cache, Analytics Engine hooks, and a complete CI/CD pipeline.一个开箱即用的 Next.js + Cloudflare 全栈项目模板，集成 Edge Runtime、D1 数据库、R2 存储和完整的 CI/CD 流程。",
-    "stars": 477,
+    "stars": 476,
     "forks": 103,
     "language": "TypeScript"
   },
@@ -36,7 +36,7 @@
     "html_url": "https://github.com/shivamanupadi/traks",
     "description": "Self-hosted, privacy-friendly web analytics that deploys into your own Cloudflare account in two minutes. Free forever, MIT.",
     "stars": 355,
-    "forks": 31,
+    "forks": 30,
     "language": "TypeScript"
   },
   {
@@ -59,8 +59,8 @@
     "full_name": "qiayue/pvuv.ai",
     "html_url": "https://github.com/qiayue/pvuv.ai",
     "description": "PVUV.ai : Privacy-friendly, self-hosted web analytics with built-in invalid-traffic detection and AdSense protection. Runs on Cloudflare Workers + D1.",
-    "stars": 164,
-    "forks": 80,
+    "stars": 172,
+    "forks": 85,
     "language": "TypeScript"
   },
   {
@@ -120,19 +120,19 @@
     "language": "JavaScript"
   },
   {
+    "full_name": "ayushcmd/air-atlas",
+    "html_url": "https://github.com/ayushcmd/air-atlas",
+    "description": "Global climate intelligence platform for real-time air quality, weather monitoring, environmental analytics, and interactive 3D visualization. Copy",
+    "stars": 58,
+    "forks": 0,
+    "language": "TypeScript"
+  },
+  {
     "full_name": "NekroAI/one-tracker",
     "html_url": "https://github.com/NekroAI/one-tracker",
     "description": "One Tracker · AI 模型价格比较/追踪 \\| Aggregates OneHub/NewAPI/OneAPI, token normalization, auto best vendor; filters/sort/analytics · Cloudflare/Hono/React/D1/Drizzle",
     "stars": 55,
     "forks": 6,
-    "language": "TypeScript"
-  },
-  {
-    "full_name": "ayushcmd/air-atlas",
-    "html_url": "https://github.com/ayushcmd/air-atlas",
-    "description": "Global climate intelligence platform for real-time air quality, weather monitoring, environmental analytics, and interactive 3D visualization. Copy",
-    "stars": 53,
-    "forks": 0,
     "language": "TypeScript"
   }
 ]
