@@ -11,8 +11,8 @@
     "full_name": "x-dr/short",
     "html_url": "https://github.com/x-dr/short",
     "description": "一个使用 Cloudflare Pages 创建的 URL 缩短器。A URL Shortener created using Cloudflare Pages",
-    "stars": 443,
-    "forks": 798,
+    "stars": 442,
+    "forks": 797,
     "language": "HTML"
   },
   {
@@ -43,7 +43,7 @@
     "full_name": "Agenty/shortener",
     "html_url": "https://github.com/Agenty/shortener",
     "description": "An open-source URL shortener to create shorten link with Cloudflare worker and pages. Deploy on Cloudflare for custom domain for free!",
-    "stars": 108,
+    "stars": 109,
     "forks": 64,
     "language": "TypeScript"
   },

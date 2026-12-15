@@ -3,15 +3,15 @@
     "full_name": "miantiao-me/Sink",
     "html_url": "https://github.com/miantiao-me/Sink",
     "description": "⚡ A Simple, Speedy, Secure, and Serverless Link Shortener with Analytics, Running Entirely on Cloudflare.",
-    "stars": 7338,
-    "forks": 5493,
+    "stars": 7342,
+    "forks": 5496,
     "language": "TypeScript"
   },
   {
     "full_name": "benvinegar/counterscale",
     "html_url": "https://github.com/benvinegar/counterscale",
     "description": "Scalable web analytics you run yourself on Cloudflare",
-    "stars": 2224,
+    "stars": 2226,
     "forks": 155,
     "language": "TypeScript"
   },
@@ -19,8 +19,8 @@
     "full_name": "RavelloH/InsightFlare",
     "html_url": "https://github.com/RavelloH/InsightFlare",
     "description": "A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.",
-    "stars": 796,
-    "forks": 21,
+    "stars": 786,
+    "forks": 20,
     "language": "TypeScript"
   },
   {
@@ -44,7 +44,7 @@
     "html_url": "https://github.com/uxiaohan/HanAnalytics",
     "description": "一个简单的网络分析跟踪器和仪表板，在 Cloudflare Pages 上即可快速部署的网站分析仪表板,无成本稳定运行",
     "stars": 280,
-    "forks": 170,
+    "forks": 171,
     "language": "Less"
   },
   {
@@ -59,8 +59,8 @@
     "full_name": "qiayue/pvuv.ai",
     "html_url": "https://github.com/qiayue/pvuv.ai",
     "description": "PVUV.ai : Privacy-friendly, self-hosted web analytics with built-in invalid-traffic detection and AdSense protection. Runs on Cloudflare Workers + D1.",
-    "stars": 172,
-    "forks": 85,
+    "stars": 173,
+    "forks": 86,
     "language": "TypeScript"
   },
   {
@@ -112,20 +112,20 @@
     "language": "HTML"
   },
   {
+    "full_name": "ayushcmd/air-atlas",
+    "html_url": "https://github.com/ayushcmd/air-atlas",
+    "description": "Global climate intelligence platform for real-time air quality, weather monitoring, environmental analytics, and interactive 3D visualization. Copy",
+    "stars": 64,
+    "forks": 0,
+    "language": "TypeScript"
+  },
+  {
     "full_name": "cloudflare/cloudflare-grafana-app",
     "html_url": "https://github.com/cloudflare/cloudflare-grafana-app",
     "description": "(DEPRECATED.) Cloudflare Grafana App allows for the collection and graphing of Cloudflare analytics data over time.",
     "stars": 60,
     "forks": 13,
     "language": "JavaScript"
-  },
-  {
-    "full_name": "ayushcmd/air-atlas",
-    "html_url": "https://github.com/ayushcmd/air-atlas",
-    "description": "Global climate intelligence platform for real-time air quality, weather monitoring, environmental analytics, and interactive 3D visualization. Copy",
-    "stars": 58,
-    "forks": 0,
-    "language": "TypeScript"
   },
   {
     "full_name": "NekroAI/one-tracker",
