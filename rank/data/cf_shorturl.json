@@ -3,7 +3,7 @@
     "full_name": "xyTom/Url-Shorten-Worker",
     "html_url": "https://github.com/xyTom/Url-Shorten-Worker",
     "description": "A URL Shortener created using Cloudflare worker",
-    "stars": 1793,
+    "stars": 1792,
     "forks": 1296,
     "language": "JavaScript"
   },
@@ -11,8 +11,8 @@
     "full_name": "x-dr/short",
     "html_url": "https://github.com/x-dr/short",
     "description": "一个使用 Cloudflare Pages 创建的 URL 缩短器。A URL Shortener created using Cloudflare Pages",
-    "stars": 442,
-    "forks": 796,
+    "stars": 441,
+    "forks": 797,
     "language": "HTML"
   },
   {
