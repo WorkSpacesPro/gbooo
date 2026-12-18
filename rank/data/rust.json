@@ -3,223 +3,223 @@
     "full_name": "anomalyco/opencode",
     "html_url": "https://github.com/anomalyco/opencode",
     "description": "The open source coding agent.",
-    "stars": 233669,
-    "forks": 32101,
+    "stars": 234016,
+    "forks": 32161,
     "language": "Rust"
   },
   {
     "full_name": "ultraworkers/claw-code",
     "html_url": "https://github.com/ultraworkers/claw-code",
     "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
-    "stars": 194399,
-    "forks": 106674,
+    "stars": 194349,
+    "forks": 106609,
     "language": "Rust"
   },
   {
     "full_name": "farion1231/cc-switch",
     "html_url": "https://github.com/farion1231/cc-switch",
     "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-    "stars": 161989,
-    "forks": 10517,
+    "stars": 162270,
+    "forks": 10531,
     "language": "Rust"
   },
   {
     "full_name": "openai/codex",
     "html_url": "https://github.com/openai/codex",
     "description": "Coding agent that runs in your terminal",
-    "stars": 138859,
-    "forks": 21975,
+    "stars": 139000,
+    "forks": 21987,
     "language": "Rust"
   },
   {
     "full_name": "rustdesk/rustdesk",
     "html_url": "https://github.com/rustdesk/rustdesk",
     "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-    "stars": 135912,
-    "forks": 22414,
+    "stars": 136129,
+    "forks": 22468,
     "language": "Rust"
   },
   {
     "full_name": "pbakaus/impeccable",
     "html_url": "https://github.com/pbakaus/impeccable",
     "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-    "stars": 127475,
-    "forks": 7774,
+    "stars": 127884,
+    "forks": 7804,
     "language": "Rust"
   },
   {
     "full_name": "rust-lang/rust",
     "html_url": "https://github.com/rust-lang/rust",
     "description": "Empowering everyone to build reliable and efficient software.",
-    "stars": 121606,
-    "forks": 16196,
+    "stars": 121674,
+    "forks": 16201,
     "language": "Rust"
   },
   {
     "full_name": "tauri-apps/tauri",
     "html_url": "https://github.com/tauri-apps/tauri",
     "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
-    "stars": 113742,
-    "forks": 4296,
+    "stars": 113805,
+    "forks": 4300,
     "language": "Rust"
   },
   {
     "full_name": "denoland/deno",
     "html_url": "https://github.com/denoland/deno",
     "description": "A modern runtime for JavaScript and TypeScript.",
-    "stars": 109143,
-    "forks": 6633,
+    "stars": 109148,
+    "forks": 6639,
     "language": "Rust"
   },
   {
     "full_name": "ruvnet/RuView",
     "html_url": "https://github.com/ruvnet/RuView",
     "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-    "stars": 107600,
-    "forks": 14016,
+    "stars": 107680,
+    "forks": 14023,
     "language": "Rust"
   },
   {
     "full_name": "oven-sh/bun",
     "html_url": "https://github.com/oven-sh/bun",
     "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
-    "stars": 97327,
-    "forks": 5233,
+    "stars": 97352,
+    "forks": 5238,
     "language": "Rust"
   },
   {
     "full_name": "zed-industries/zed",
     "html_url": "https://github.com/zed-industries/zed",
     "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
-    "stars": 97077,
-    "forks": 12170,
+    "stars": 97155,
+    "forks": 12182,
     "language": "Rust"
   },
   {
     "full_name": "astral-sh/uv",
     "html_url": "https://github.com/astral-sh/uv",
     "description": "An extremely fast Python package and project manager, written in Rust.",
-    "stars": 93344,
-    "forks": 3994,
+    "stars": 93406,
+    "forks": 4000,
     "language": "Rust"
   },
   {
     "full_name": "rtk-ai/rtk",
     "html_url": "https://github.com/rtk-ai/rtk",
     "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-    "stars": 90133,
-    "forks": 5853,
+    "stars": 90232,
+    "forks": 5864,
     "language": "Rust"
   },
   {
     "full_name": "storytold/photocraft",
     "html_url": "https://github.com/storytold/photocraft",
     "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
-    "stars": 84857,
-    "forks": 14736,
+    "stars": 84983,
+    "forks": 14751,
     "language": "Rust"
   },
   {
     "full_name": "unionlabs/union",
     "html_url": "https://github.com/unionlabs/union",
     "description": "The trust-minimized, zero-knowledge bridging protocol, designed for censorship resistance, extremely high security, and usage in decentralized finance.",
-    "stars": 73685,
-    "forks": 3891,
+    "stars": 73682,
+    "forks": 3892,
     "language": "Rust"
   },
   {
     "full_name": "dani-garcia/vaultwarden",
     "html_url": "https://github.com/dani-garcia/vaultwarden",
     "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
-    "stars": 72773,
-    "forks": 3650,
+    "stars": 72820,
+    "forks": 3658,
     "language": "Rust"
   },
   {
     "full_name": "LadybirdBrowser/ladybird",
     "html_url": "https://github.com/LadybirdBrowser/ladybird",
     "description": "Truly independent web browser",
-    "stars": 72010,
-    "forks": 3483,
+    "stars": 72129,
+    "forks": 3488,
     "language": "Rust"
   },
   {
     "full_name": "BurntSushi/ripgrep",
     "html_url": "https://github.com/BurntSushi/ripgrep",
     "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
-    "stars": 71056,
-    "forks": 3145,
+    "stars": 71091,
+    "forks": 3147,
     "language": "Rust"
   },
   {
     "full_name": "openinterpreter/openinterpreter",
     "html_url": "https://github.com/openinterpreter/openinterpreter",
     "description": "A coding agent for open models like Kimi K3.1 and GLM 5.3",
-    "stars": 69085,
-    "forks": 5952,
+    "stars": 69091,
+    "forks": 5953,
     "language": "Rust"
   },
   {
     "full_name": "alacritty/alacritty",
     "html_url": "https://github.com/alacritty/alacritty",
     "description": "A cross-platform, OpenGL terminal emulator.",
-    "stars": 66488,
-    "forks": 3739,
+    "stars": 66496,
+    "forks": 3741,
     "language": "Rust"
   },
   {
     "full_name": "warpdotdev/warp",
     "html_url": "https://github.com/warpdotdev/warp",
     "description": "Warp is an agentic development environment, born out of the terminal.",
-    "stars": 66339,
-    "forks": 5832,
+    "stars": 66349,
+    "forks": 5833,
     "language": "Rust"
   },
   {
     "full_name": "rust-lang/rustlings",
     "html_url": "https://github.com/rust-lang/rustlings",
     "description": ":crab: Small exercises to get you used to reading and writing Rust code!",
-    "stars": 65067,
-    "forks": 11302,
+    "stars": 65078,
+    "forks": 11300,
     "language": "Rust"
   },
   {
     "full_name": "tw93/Pake",
     "html_url": "https://github.com/tw93/Pake",
     "description": "Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.",
-    "stars": 64527,
-    "forks": 13159,
+    "stars": 64553,
+    "forks": 13161,
     "language": "Rust"
   },
   {
     "full_name": "sharkdp/bat",
     "html_url": "https://github.com/sharkdp/bat",
     "description": "A cat(1) clone with wings.",
-    "stars": 61816,
-    "forks": 2024,
+    "stars": 61834,
+    "forks": 2026,
     "language": "Rust"
   },
   {
     "full_name": "rust-unofficial/awesome-rust",
     "html_url": "https://github.com/rust-unofficial/awesome-rust",
     "description": "A curated list of Rust code and resources.",
-    "stars": 61547,
-    "forks": 3959,
+    "stars": 61612,
+    "forks": 3968,
     "language": "Rust"
   },
   {
     "full_name": "FuelLabs/sway",
     "html_url": "https://github.com/FuelLabs/sway",
     "description": "🌴 Empowering everyone to build reliable and efficient smart contracts.",
-    "stars": 61292,
-    "forks": 5418,
+    "stars": 61291,
+    "forks": 5419,
     "language": "Rust"
   },
   {
     "full_name": "starship/starship",
     "html_url": "https://github.com/starship/starship",
     "description": "☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!",
-    "stars": 61189,
+    "stars": 61205,
     "forks": 2874,
     "language": "Rust"
   },
@@ -227,16 +227,16 @@
     "full_name": "meilisearch/meilisearch",
     "html_url": "https://github.com/meilisearch/meilisearch",
     "description": "A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.",
-    "stars": 60234,
-    "forks": 2825,
+    "stars": 60244,
+    "forks": 2828,
     "language": "Rust"
   },
   {
     "full_name": "typst/typst",
     "html_url": "https://github.com/typst/typst",
     "description": "A markup-based typesetting system that is powerful and easy to learn.",
-    "stars": 57912,
-    "forks": 1845,
+    "stars": 57932,
+    "forks": 1847,
     "language": "Rust"
   }
 ]

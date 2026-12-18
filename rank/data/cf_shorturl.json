@@ -3,7 +3,7 @@
     "full_name": "xyTom/Url-Shorten-Worker",
     "html_url": "https://github.com/xyTom/Url-Shorten-Worker",
     "description": "A URL Shortener created using Cloudflare worker",
-    "stars": 1792,
+    "stars": 1791,
     "forks": 1296,
     "language": "JavaScript"
   },
@@ -54,5 +54,13 @@
     "stars": 71,
     "forks": 16,
     "language": "-"
+  },
+  {
+    "full_name": "baronunread/rdyrct",
+    "html_url": "https://github.com/baronunread/rdyrct",
+    "description": "Open-source URL shortener for teams: branded short links, QR codes, and custom domains on Cloudflare Workers.",
+    "stars": 53,
+    "forks": 8,
+    "language": "TypeScript"
   }
 ]
