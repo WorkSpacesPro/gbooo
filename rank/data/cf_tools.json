@@ -4,14 +4,14 @@
     "html_url": "https://github.com/miantiao-me/Sink",
     "description": "⚡ A Simple, Speedy, Secure, and Serverless Link Shortener with Analytics, Running Entirely on Cloudflare.",
     "stars": 7347,
-    "forks": 5511,
+    "forks": 5516,
     "language": "TypeScript"
   },
   {
     "full_name": "benvinegar/counterscale",
     "html_url": "https://github.com/benvinegar/counterscale",
     "description": "Scalable web analytics you run yourself on Cloudflare",
-    "stars": 2228,
+    "stars": 2230,
     "forks": 154,
     "language": "TypeScript"
   },
@@ -19,16 +19,16 @@
     "full_name": "RavelloH/InsightFlare",
     "html_url": "https://github.com/RavelloH/InsightFlare",
     "description": "A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.",
-    "stars": 786,
-    "forks": 28,
+    "stars": 789,
+    "forks": 32,
     "language": "TypeScript"
   },
   {
     "full_name": "A7s-AI/a7s-builder",
     "html_url": "https://github.com/A7s-AI/a7s-builder",
     "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
-    "stars": 625,
-    "forks": 287,
+    "stars": 684,
+    "forks": 317,
     "language": "TypeScript"
   },
   {
@@ -67,8 +67,8 @@
     "full_name": "qiayue/pvuv.ai",
     "html_url": "https://github.com/qiayue/pvuv.ai",
     "description": "PVUV.ai : Privacy-friendly, self-hosted web analytics with built-in invalid-traffic detection and AdSense protection. Runs on Cloudflare Workers + D1.",
-    "stars": 177,
-    "forks": 89,
+    "stars": 178,
+    "forks": 90,
     "language": "TypeScript"
   },
   {
