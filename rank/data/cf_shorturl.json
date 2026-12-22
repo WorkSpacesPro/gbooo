@@ -59,8 +59,8 @@
     "full_name": "baronunread/rdyrct",
     "html_url": "https://github.com/baronunread/rdyrct",
     "description": "Open-source URL shortener for teams: branded short links, QR codes, and custom domains on Cloudflare Workers.",
-    "stars": 53,
-    "forks": 8,
+    "stars": 54,
+    "forks": 9,
     "language": "TypeScript"
   }
 ]

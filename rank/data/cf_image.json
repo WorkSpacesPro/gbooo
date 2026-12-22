@@ -3,7 +3,7 @@
     "full_name": "Molunerfinn/PicGo",
     "html_url": "https://github.com/Molunerfinn/PicGo",
     "description": ":rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services  (S3, GitHub, Cloudflare R2, Imgur, Aliyun OSS...). Paste, upload, done.",
-    "stars": 27580,
+    "stars": 27587,
     "forks": 2337,
     "language": "TypeScript"
   },
@@ -11,32 +11,32 @@
     "full_name": "anhao/ai-pose-gallery-zh",
     "html_url": "https://github.com/anhao/ai-pose-gallery-zh",
     "description": "Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) & ComfyUI Custom Node Plugin — Pose, Costume & Portrait 3-in-1 studio with OpenAI GPT Image, Gemini, PixAI & ComfyUI support (中文 / EN / ไทย)",
-    "stars": 10811,
-    "forks": 2797,
+    "stars": 10858,
+    "forks": 2803,
     "language": "TypeScript"
   },
   {
     "full_name": "MarSeventh/CloudFlare-ImgBed",
     "html_url": "https://github.com/MarSeventh/CloudFlare-ImgBed",
     "description": "🏖️ A serverless, open-source file hosting solution built on Cloudflare. Supports image hosting, secure file storage, and personal cloud drive capabilities.",
-    "stars": 7084,
-    "forks": 9086,
+    "stars": 7090,
+    "forks": 9089,
     "language": "JavaScript"
   },
   {
     "full_name": "cf-pages/Telegraph-Image",
     "html_url": "https://github.com/cf-pages/Telegraph-Image",
     "description": "Image Hosting solution, Flickr/imgur alternative, make it easy for users to share their images. Using Cloudflare Pages and Telegraph.",
-    "stars": 4709,
-    "forks": 8813,
+    "stars": 4708,
+    "forks": 8810,
     "language": "HTML"
   },
   {
     "full_name": "elliothux/open-compute",
     "html_url": "https://github.com/elliothux/open-compute",
     "description": "Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vectorize、AI Search、Artifacts、Static Assets、Service Bindings、Dynamic Workers、LogTail、Gateway in one Rust binary.",
-    "stars": 4589,
-    "forks": 331,
+    "stars": 4587,
+    "forks": 332,
     "language": "Rust"
   },
   {
@@ -44,7 +44,7 @@
     "html_url": "https://github.com/oznu/docker-cloudflare-ddns",
     "description": "A small amd64/ARM/ARM64 Docker image that allows you to use CloudFlare as a DDNS / DynDNS Provider.",
     "stars": 1144,
-    "forks": 214,
+    "forks": 213,
     "language": "Shell"
   },
   {
@@ -59,7 +59,7 @@
     "full_name": "vikiboss/r2-web",
     "html_url": "https://github.com/vikiboss/r2-web",
     "description": "📁 轻盈优雅的 Web 原生 Cloudflare R2 桶文件管理器，一切皆在浏览器中完成。 \\| 📁 A lightweight, elegant, pure-browser Cloudflare R2 file manager. Everything happens right in your browser.",
-    "stars": 512,
+    "stars": 514,
     "forks": 110,
     "language": "JavaScript"
   },
@@ -123,7 +123,7 @@
     "full_name": "saurav-z/free-image-generation-api",
     "html_url": "https://github.com/saurav-z/free-image-generation-api",
     "description": "Free AI Image Generation API using Cloudflare Workers",
-    "stars": 338,
+    "stars": 339,
     "forks": 140,
     "language": "HTML"
   },
@@ -147,8 +147,8 @@
     "full_name": "kritihq/kriti-images",
     "html_url": "https://github.com/kritihq/kriti-images",
     "description": "Transform & Optimise images (Cloudflare Images alternative)",
-    "stars": 271,
-    "forks": 16,
+    "stars": 270,
+    "forks": 15,
     "language": "Go"
   },
   {
@@ -156,7 +156,7 @@
     "html_url": "https://github.com/KJGX66F/unikraft-xray-node",
     "description": "Unikraft Cloud xray VLESS node: WS primary + XHTTP backup, direct + Cloudflare dual links. GitHub Actions builds the image to GHCR; fork and build your own.",
     "stars": 257,
-    "forks": 486,
+    "forks": 487,
     "language": "Shell"
   },
   {
@@ -203,7 +203,7 @@
     "full_name": "homeall/caddy-reverse-proxy-cloudflare",
     "html_url": "https://github.com/homeall/caddy-reverse-proxy-cloudflare",
     "description": "Caddy server Docker image with Cloudflare plugin enabled for easy reverse proxying.",
-    "stars": 174,
+    "stars": 173,
     "forks": 16,
     "language": "Dockerfile"
   },
