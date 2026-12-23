@@ -3,8 +3,8 @@
     "full_name": "miantiao-me/Sink",
     "html_url": "https://github.com/miantiao-me/Sink",
     "description": "⚡ A Simple, Speedy, Secure, and Serverless Link Shortener with Analytics, Running Entirely on Cloudflare.",
-    "stars": 7350,
-    "forks": 5527,
+    "stars": 7349,
+    "forks": 5533,
     "language": "TypeScript"
   },
   {
@@ -16,19 +16,19 @@
     "language": "TypeScript"
   },
   {
-    "full_name": "RavelloH/InsightFlare",
-    "html_url": "https://github.com/RavelloH/InsightFlare",
-    "description": "A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.",
-    "stars": 797,
-    "forks": 34,
-    "language": "TypeScript"
-  },
-  {
     "full_name": "A7s-AI/a7s-builder",
     "html_url": "https://github.com/A7s-AI/a7s-builder",
     "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
-    "stars": 795,
-    "forks": 358,
+    "stars": 821,
+    "forks": 369,
+    "language": "TypeScript"
+  },
+  {
+    "full_name": "RavelloH/InsightFlare",
+    "html_url": "https://github.com/RavelloH/InsightFlare",
+    "description": "A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.",
+    "stars": 798,
+    "forks": 34,
     "language": "TypeScript"
   },
   {
@@ -68,7 +68,7 @@
     "html_url": "https://github.com/qiayue/pvuv.ai",
     "description": "PVUV.ai : Privacy-friendly, self-hosted web analytics with built-in invalid-traffic detection and AdSense protection. Runs on Cloudflare Workers + D1.",
     "stars": 180,
-    "forks": 90,
+    "forks": 89,
     "language": "TypeScript"
   },
   {
@@ -107,7 +107,7 @@
     "full_name": "ayushcmd/air-atlas",
     "html_url": "https://github.com/ayushcmd/air-atlas",
     "description": "Global climate intelligence platform for real-time air quality, weather monitoring, environmental analytics, and interactive 3D visualization. Copy",
-    "stars": 77,
+    "stars": 81,
     "forks": 0,
     "language": "TypeScript"
   },

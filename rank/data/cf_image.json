@@ -3,47 +3,39 @@
     "full_name": "Molunerfinn/PicGo",
     "html_url": "https://github.com/Molunerfinn/PicGo",
     "description": ":rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services  (S3, GitHub, Cloudflare R2, Imgur, Aliyun OSS...). Paste, upload, done.",
-    "stars": 27587,
-    "forks": 2337,
-    "language": "TypeScript"
-  },
-  {
-    "full_name": "anhao/ai-pose-gallery-zh",
-    "html_url": "https://github.com/anhao/ai-pose-gallery-zh",
-    "description": "Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) & ComfyUI Custom Node Plugin — Pose, Costume & Portrait 3-in-1 studio with OpenAI GPT Image, Gemini, PixAI & ComfyUI support (中文 / EN / ไทย)",
-    "stars": 10858,
-    "forks": 2803,
+    "stars": 27600,
+    "forks": 2336,
     "language": "TypeScript"
   },
   {
     "full_name": "MarSeventh/CloudFlare-ImgBed",
     "html_url": "https://github.com/MarSeventh/CloudFlare-ImgBed",
     "description": "🏖️ A serverless, open-source file hosting solution built on Cloudflare. Supports image hosting, secure file storage, and personal cloud drive capabilities.",
-    "stars": 7090,
-    "forks": 9089,
+    "stars": 7092,
+    "forks": 9094,
     "language": "JavaScript"
   },
   {
     "full_name": "cf-pages/Telegraph-Image",
     "html_url": "https://github.com/cf-pages/Telegraph-Image",
     "description": "Image Hosting solution, Flickr/imgur alternative, make it easy for users to share their images. Using Cloudflare Pages and Telegraph.",
-    "stars": 4708,
-    "forks": 8810,
+    "stars": 4707,
+    "forks": 8811,
     "language": "HTML"
   },
   {
     "full_name": "elliothux/open-compute",
     "html_url": "https://github.com/elliothux/open-compute",
     "description": "Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vectorize、AI Search、Artifacts、Static Assets、Service Bindings、Dynamic Workers、LogTail、Gateway in one Rust binary.",
-    "stars": 4587,
-    "forks": 332,
+    "stars": 4585,
+    "forks": 331,
     "language": "Rust"
   },
   {
     "full_name": "oznu/docker-cloudflare-ddns",
     "html_url": "https://github.com/oznu/docker-cloudflare-ddns",
     "description": "A small amd64/ARM/ARM64 Docker image that allows you to use CloudFlare as a DDNS / DynDNS Provider.",
-    "stars": 1144,
+    "stars": 1143,
     "forks": 213,
     "language": "Shell"
   },
@@ -59,7 +51,7 @@
     "full_name": "vikiboss/r2-web",
     "html_url": "https://github.com/vikiboss/r2-web",
     "description": "📁 轻盈优雅的 Web 原生 Cloudflare R2 桶文件管理器，一切皆在浏览器中完成。 \\| 📁 A lightweight, elegant, pure-browser Cloudflare R2 file manager. Everything happens right in your browser.",
-    "stars": 514,
+    "stars": 513,
     "forks": 110,
     "language": "JavaScript"
   },
@@ -75,7 +67,7 @@
     "full_name": "WisdomSky/Cloudflared-web",
     "html_url": "https://github.com/WisdomSky/Cloudflared-web",
     "description": "Cloudflared-web is a docker image that packages both cloudflared cli and a simple Web UI to easily start or stop remotely-managed Cloudflare tunnel.",
-    "stars": 484,
+    "stars": 483,
     "forks": 53,
     "language": "JavaScript"
   },
@@ -115,7 +107,7 @@
     "full_name": "CaddyBuilds/caddy-cloudflare",
     "html_url": "https://github.com/CaddyBuilds/caddy-cloudflare",
     "description": "Caddy Docker image with Cloudflare DNS module",
-    "stars": 348,
+    "stars": 350,
     "forks": 82,
     "language": "Dockerfile"
   },
@@ -123,7 +115,7 @@
     "full_name": "saurav-z/free-image-generation-api",
     "html_url": "https://github.com/saurav-z/free-image-generation-api",
     "description": "Free AI Image Generation API using Cloudflare Workers",
-    "stars": 339,
+    "stars": 340,
     "forks": 140,
     "language": "HTML"
   },
@@ -236,7 +228,15 @@
     "html_url": "https://github.com/weijunext/image-url-converter",
     "description": "A simple tool that converts any image URL into a permanent link hosted on Cloudflare R2. Perfect for individuals or small projects needing image hosting services.",
     "stars": 153,
-    "forks": 23,
+    "forks": 22,
     "language": "TypeScript"
+  },
+  {
+    "full_name": "mixmoe/HikariSearch",
+    "html_url": "https://github.com/mixmoe/HikariSearch",
+    "description": "一款动漫图片搜索引擎聚合网站, 基于 Cloudflare 提供的 Pages Function. / A collection of anime image search engines, based on Cloudflare Pages Function.",
+    "stars": 153,
+    "forks": 29,
+    "language": "Vue"
   }
 ]
