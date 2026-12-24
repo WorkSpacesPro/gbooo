@@ -3,450 +3,450 @@
     "full_name": "stablyai/orca",
     "html_url": "https://github.com/stablyai/orca",
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-    "stars": 206233,
-    "forks": 13392,
+    "stars": 209144,
+    "forks": 13580,
     "language": "TypeScript",
-    "growth": 18332
+    "growth": 19011
   },
   {
     "full_name": "ccch1mneyyy/dsh-Go",
     "html_url": "https://github.com/ccch1mneyyy/dsh-Go",
     "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-    "stars": 70981,
-    "forks": 2664,
+    "stars": 73656,
+    "forks": 2969,
     "language": "Dart",
-    "growth": 12675
+    "growth": 13452
   },
   {
     "full_name": "morluto/rea",
     "html_url": "https://github.com/morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-    "stars": 508276,
-    "forks": 121103,
+    "stars": 509294,
+    "forks": 121241,
     "language": "TypeScript",
-    "growth": 6968
+    "growth": 7091
   },
   {
     "full_name": "pingdotgg/t3code",
     "html_url": "https://github.com/pingdotgg/t3code",
     "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-    "stars": 109169,
-    "forks": 18114,
+    "stars": 110181,
+    "forks": 18244,
     "language": "TypeScript",
-    "growth": 6709
+    "growth": 6935
   },
   {
     "full_name": "mattpocock/skills",
     "html_url": "https://github.com/mattpocock/skills",
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "stars": 355714,
-    "forks": 30130,
+    "stars": 356492,
+    "forks": 30189,
     "language": "Shell",
-    "growth": 6660
+    "growth": 6445
   },
   {
     "full_name": "debpalash/VoiceStudio",
     "html_url": "https://github.com/debpalash/VoiceStudio",
     "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-    "stars": 134371,
-    "forks": 15072,
+    "stars": 134877,
+    "forks": 15122,
     "language": "Python",
-    "growth": 5603
-  },
-  {
-    "full_name": "heygen-com/hyperframes",
-    "html_url": "https://github.com/heygen-com/hyperframes",
-    "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-    "stars": 112454,
-    "forks": 10574,
-    "language": "TypeScript",
-    "growth": 4581
-  },
-  {
-    "full_name": "DietrichGebert/ponytail",
-    "html_url": "https://github.com/DietrichGebert/ponytail",
-    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "stars": 218509,
-    "forks": 12921,
-    "language": "JavaScript",
-    "growth": 4140
-  },
-  {
-    "full_name": "obra/superpowers",
-    "html_url": "https://github.com/obra/superpowers",
-    "description": "An agentic skills framework & software development methodology that works.",
-    "stars": 342560,
-    "forks": 30343,
-    "language": "Shell",
-    "growth": 3600
-  },
-  {
-    "full_name": "sindresorhus/awesome",
-    "html_url": "https://github.com/sindresorhus/awesome",
-    "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
-    "stars": 557099,
-    "forks": 39269,
-    "language": "-",
-    "growth": 3556
+    "growth": 5679
   },
   {
     "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
     "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
     "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-    "stars": 167748,
-    "forks": 17541,
+    "stars": 168966,
+    "forks": 17634,
     "language": "Python",
-    "growth": 3376
+    "growth": 4248
   },
   {
-    "full_name": "affaan-m/ECC",
-    "html_url": "https://github.com/affaan-m/ECC",
-    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-    "stars": 327073,
-    "forks": 47729,
+    "full_name": "DietrichGebert/ponytail",
+    "html_url": "https://github.com/DietrichGebert/ponytail",
+    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "stars": 219027,
+    "forks": 12963,
     "language": "JavaScript",
-    "growth": 3323
+    "growth": 4085
+  },
+  {
+    "full_name": "heygen-com/hyperframes",
+    "html_url": "https://github.com/heygen-com/hyperframes",
+    "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+    "stars": 113093,
+    "forks": 10656,
+    "language": "TypeScript",
+    "growth": 3945
+  },
+  {
+    "full_name": "obra/superpowers",
+    "html_url": "https://github.com/obra/superpowers",
+    "description": "An agentic skills framework & software development methodology that works.",
+    "stars": 343053,
+    "forks": 30367,
+    "language": "Shell",
+    "growth": 3698
+  },
+  {
+    "full_name": "sindresorhus/awesome",
+    "html_url": "https://github.com/sindresorhus/awesome",
+    "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
+    "stars": 557631,
+    "forks": 39270,
+    "language": "-",
+    "growth": 3697
   },
   {
     "full_name": "VoltAgent/awesome-design-md",
     "html_url": "https://github.com/VoltAgent/awesome-design-md",
     "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-    "stars": 144597,
-    "forks": 15523,
+    "stars": 145362,
+    "forks": 15569,
     "language": "-",
-    "growth": 3311
+    "growth": 3652
+  },
+  {
+    "full_name": "affaan-m/ECC",
+    "html_url": "https://github.com/affaan-m/ECC",
+    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+    "stars": 327618,
+    "forks": 47785,
+    "language": "JavaScript",
+    "growth": 3555
   },
   {
     "full_name": "deepseek-ai/deepseek-harness",
     "html_url": "https://github.com/deepseek-ai/deepseek-harness",
     "description": "DeepSeek Harness: Everything is a Plugin.",
-    "stars": 298998,
-    "forks": 37690,
+    "stars": 299563,
+    "forks": 37754,
     "language": "TypeScript",
-    "growth": 3102
-  },
-  {
-    "full_name": "Leonxlnx/taste-skill",
-    "html_url": "https://github.com/Leonxlnx/taste-skill",
-    "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-    "stars": 132615,
-    "forks": 9025,
-    "language": "JavaScript",
-    "growth": 2767
-  },
-  {
-    "full_name": "pbakaus/impeccable",
-    "html_url": "https://github.com/pbakaus/impeccable",
-    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-    "stars": 129897,
-    "forks": 7950,
-    "language": "Rust",
-    "growth": 2738
+    "growth": 3216
   },
   {
     "full_name": "HKUDS/Vibe-Trading",
     "html_url": "https://github.com/HKUDS/Vibe-Trading",
     "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-    "stars": 42718,
-    "forks": 6765,
+    "stars": 43246,
+    "forks": 6809,
     "language": "Python",
-    "growth": 2602
+    "growth": 3084
   },
   {
-    "full_name": "Graphify-Labs/graphify",
-    "html_url": "https://github.com/Graphify-Labs/graphify",
-    "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-    "stars": 164163,
-    "forks": 15864,
-    "language": "Python",
-    "growth": 2571
+    "full_name": "Leonxlnx/taste-skill",
+    "html_url": "https://github.com/Leonxlnx/taste-skill",
+    "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+    "stars": 133058,
+    "forks": 9048,
+    "language": "JavaScript",
+    "growth": 2950
   },
   {
-    "full_name": "anthropics/skills",
-    "html_url": "https://github.com/anthropics/skills",
-    "description": "Public repository for Agent Skills",
-    "stars": 211058,
-    "forks": 24640,
-    "language": "Python",
-    "growth": 2460
+    "full_name": "pbakaus/impeccable",
+    "html_url": "https://github.com/pbakaus/impeccable",
+    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "stars": 130333,
+    "forks": 7973,
+    "language": "Rust",
+    "growth": 2858
   },
   {
     "full_name": "ruvnet/RuView",
     "html_url": "https://github.com/ruvnet/RuView",
     "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-    "stars": 109883,
-    "forks": 14162,
+    "stars": 110253,
+    "forks": 14190,
     "language": "Rust",
-    "growth": 2351
+    "growth": 2653
+  },
+  {
+    "full_name": "anthropics/skills",
+    "html_url": "https://github.com/anthropics/skills",
+    "description": "Public repository for Agent Skills",
+    "stars": 211447,
+    "forks": 24675,
+    "language": "Python",
+    "growth": 2593
+  },
+  {
+    "full_name": "Graphify-Labs/graphify",
+    "html_url": "https://github.com/Graphify-Labs/graphify",
+    "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+    "stars": 164474,
+    "forks": 15896,
+    "language": "Python",
+    "growth": 2589
   },
   {
     "full_name": "firecrawl/firecrawl",
     "html_url": "https://github.com/firecrawl/firecrawl",
     "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-    "stars": 223234,
-    "forks": 11636,
+    "stars": 223558,
+    "forks": 11658,
     "language": "TypeScript",
-    "growth": 2295
+    "growth": 2358
   },
   {
     "full_name": "awesome-selfhosted/awesome-selfhosted",
     "html_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
     "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
-    "stars": 348954,
-    "forks": 16248,
+    "stars": 349287,
+    "forks": 16251,
     "language": "-",
-    "growth": 2215
-  },
-  {
-    "full_name": "tt-a1i/archify",
-    "html_url": "https://github.com/tt-a1i/archify",
-    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-    "stars": 113499,
-    "forks": 7820,
-    "language": "JavaScript",
-    "growth": 2211
-  },
-  {
-    "full_name": "NousResearch/hermes-agent",
-    "html_url": "https://github.com/NousResearch/hermes-agent",
-    "description": "The agent that grows with you",
-    "stars": 275587,
-    "forks": 63066,
-    "language": "Python",
-    "growth": 2196
+    "growth": 2297
   },
   {
     "full_name": "Ebony-Vinyl/dsh-our-free-model",
     "html_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
     "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
-    "stars": 101071,
-    "forks": 2957,
+    "stars": 101394,
+    "forks": 2966,
     "language": "JavaScript",
-    "growth": 2129
+    "growth": 2214
+  },
+  {
+    "full_name": "tt-a1i/archify",
+    "html_url": "https://github.com/tt-a1i/archify",
+    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+    "stars": 113783,
+    "forks": 7816,
+    "language": "JavaScript",
+    "growth": 2173
+  },
+  {
+    "full_name": "NousResearch/hermes-agent",
+    "html_url": "https://github.com/NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "stars": 275838,
+    "forks": 63218,
+    "language": "Python",
+    "growth": 2156
   },
   {
     "full_name": "immich-app/immich",
     "html_url": "https://github.com/immich-app/immich",
     "description": "High performance self-hosted photo and video management solution.",
-    "stars": 123668,
-    "forks": 8049,
+    "stars": 123792,
+    "forks": 8061,
     "language": "TypeScript",
-    "growth": 2073
+    "growth": 2129
   },
   {
     "full_name": "anomalyco/opencode",
     "html_url": "https://github.com/anomalyco/opencode",
     "description": "The open source coding agent.",
-    "stars": 235445,
-    "forks": 32457,
+    "stars": 235780,
+    "forks": 32556,
     "language": "Rust",
-    "growth": 1964
-  },
-  {
-    "full_name": "Panniantong/Agent-Reach",
-    "html_url": "https://github.com/Panniantong/Agent-Reach",
-    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-    "stars": 123074,
-    "forks": 11192,
-    "language": "Python",
-    "growth": 1909
+    "growth": 2111
   },
   {
     "full_name": "clash-verge-rev/clash-verge-rev",
     "html_url": "https://github.com/clash-verge-rev/clash-verge-rev",
     "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-    "stars": 166878,
-    "forks": 11916,
+    "stars": 167157,
+    "forks": 11933,
     "language": "Rust",
-    "growth": 1817
-  },
-  {
-    "full_name": "trimstray/the-book-of-secret-knowledge",
-    "html_url": "https://github.com/trimstray/the-book-of-secret-knowledge",
-    "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
-    "stars": 268132,
-    "forks": 15186,
-    "language": "-",
-    "growth": 1738
+    "growth": 1879
   },
   {
     "full_name": "521xueweihan/HelloGitHub",
     "html_url": "https://github.com/521xueweihan/HelloGitHub",
     "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
-    "stars": 197324,
-    "forks": 13593,
+    "stars": 197659,
+    "forks": 13596,
     "language": "Python",
-    "growth": 1709
+    "growth": 1843
+  },
+  {
+    "full_name": "trimstray/the-book-of-secret-knowledge",
+    "html_url": "https://github.com/trimstray/the-book-of-secret-knowledge",
+    "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
+    "stars": 268409,
+    "forks": 15190,
+    "language": "-",
+    "growth": 1819
   },
   {
     "full_name": "yt-dlp/yt-dlp",
     "html_url": "https://github.com/yt-dlp/yt-dlp",
     "description": "A feature-rich command-line audio/video downloader",
-    "stars": 217655,
-    "forks": 19322,
+    "stars": 217913,
+    "forks": 19330,
     "language": "Python",
-    "growth": 1698
+    "growth": 1779
   },
   {
-    "full_name": "OpenMontageInc/OpenMontage",
-    "html_url": "https://github.com/OpenMontageInc/OpenMontage",
-    "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
-    "stars": 90536,
-    "forks": 12400,
+    "full_name": "Panniantong/Agent-Reach",
+    "html_url": "https://github.com/Panniantong/Agent-Reach",
+    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "stars": 123302,
+    "forks": 11207,
     "language": "Python",
-    "growth": 1638
-  },
-  {
-    "full_name": "farion1231/cc-switch",
-    "html_url": "https://github.com/farion1231/cc-switch",
-    "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-    "stars": 163383,
-    "forks": 10587,
-    "language": "Rust",
-    "growth": 1578
+    "growth": 1756
   },
   {
     "full_name": "microsoft/markitdown",
     "html_url": "https://github.com/microsoft/markitdown",
     "description": "Python tool for converting files and office documents to Markdown.",
-    "stars": 203809,
-    "forks": 15664,
+    "stars": 204119,
+    "forks": 15686,
     "language": "Python",
-    "growth": 1563
+    "growth": 1732
   },
   {
-    "full_name": "cloudflare/security-audit-skill",
-    "html_url": "https://github.com/cloudflare/security-audit-skill",
-    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-    "stars": 89729,
-    "forks": 6184,
-    "language": "JavaScript",
-    "growth": 1547
-  },
-  {
-    "full_name": "paperclipai/paperclip",
-    "html_url": "https://github.com/paperclipai/paperclip",
-    "description": "The open-source app everyone uses to manage agents at work",
-    "stars": 123829,
-    "forks": 20672,
-    "language": "TypeScript",
-    "growth": 1515
-  },
-  {
-    "full_name": "vinta/awesome-python",
-    "html_url": "https://github.com/vinta/awesome-python",
-    "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-    "stars": 341887,
-    "forks": 29291,
-    "language": "Python",
-    "growth": 1457
-  },
-  {
-    "full_name": "avelino/awesome-go",
-    "html_url": "https://github.com/avelino/awesome-go",
-    "description": "A curated list of awesome Go frameworks, libraries and software",
-    "stars": 201263,
-    "forks": 13899,
-    "language": "Go",
-    "growth": 1394
-  },
-  {
-    "full_name": "hugohe3/ppt-master",
-    "html_url": "https://github.com/hugohe3/ppt-master",
-    "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
-    "stars": 86411,
-    "forks": 6647,
-    "language": "Python",
-    "growth": 1369
-  },
-  {
-    "full_name": "51bodila/all-uncensored-ai",
-    "html_url": "https://github.com/51bodila/all-uncensored-ai",
-    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-    "stars": 8442,
-    "forks": 930,
-    "language": "Python",
-    "growth": 1356
-  },
-  {
-    "full_name": "rustdesk/rustdesk",
-    "html_url": "https://github.com/rustdesk/rustdesk",
-    "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-    "stars": 137094,
-    "forks": 22668,
+    "full_name": "farion1231/cc-switch",
+    "html_url": "https://github.com/farion1231/cc-switch",
+    "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+    "stars": 163669,
+    "forks": 10602,
     "language": "Rust",
-    "growth": 1355
+    "growth": 1680
   },
   {
     "full_name": "earendil-works/pi",
     "html_url": "https://github.com/earendil-works/pi",
     "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-    "stars": 128708,
-    "forks": 16735,
+    "stars": 129108,
+    "forks": 16779,
     "language": "TypeScript",
-    "growth": 1346
+    "growth": 1639
+  },
+  {
+    "full_name": "OpenMontageInc/OpenMontage",
+    "html_url": "https://github.com/OpenMontageInc/OpenMontage",
+    "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
+    "stars": 90755,
+    "forks": 12413,
+    "language": "Python",
+    "growth": 1624
+  },
+  {
+    "full_name": "cloudflare/security-audit-skill",
+    "html_url": "https://github.com/cloudflare/security-audit-skill",
+    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "stars": 89920,
+    "forks": 6200,
+    "language": "JavaScript",
+    "growth": 1543
+  },
+  {
+    "full_name": "paperclipai/paperclip",
+    "html_url": "https://github.com/paperclipai/paperclip",
+    "description": "The open-source app everyone uses to manage agents at work",
+    "stars": 124038,
+    "forks": 20715,
+    "language": "TypeScript",
+    "growth": 1526
+  },
+  {
+    "full_name": "vinta/awesome-python",
+    "html_url": "https://github.com/vinta/awesome-python",
+    "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+    "stars": 342064,
+    "forks": 29278,
+    "language": "Python",
+    "growth": 1492
+  },
+  {
+    "full_name": "avelino/awesome-go",
+    "html_url": "https://github.com/avelino/awesome-go",
+    "description": "A curated list of awesome Go frameworks, libraries and software",
+    "stars": 201475,
+    "forks": 13902,
+    "language": "Go",
+    "growth": 1465
+  },
+  {
+    "full_name": "hugohe3/ppt-master",
+    "html_url": "https://github.com/hugohe3/ppt-master",
+    "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
+    "stars": 86617,
+    "forks": 6659,
+    "language": "Python",
+    "growth": 1438
+  },
+  {
+    "full_name": "rustdesk/rustdesk",
+    "html_url": "https://github.com/rustdesk/rustdesk",
+    "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+    "stars": 137325,
+    "forks": 22708,
+    "language": "Rust",
+    "growth": 1413
   },
   {
     "full_name": "JuliusBrussee/caveman",
     "html_url": "https://github.com/JuliusBrussee/caveman",
     "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-    "stars": 128330,
-    "forks": 7524,
+    "stars": 128515,
+    "forks": 7526,
     "language": "Go",
-    "growth": 1323
+    "growth": 1371
+  },
+  {
+    "full_name": "51bodila/all-uncensored-ai",
+    "html_url": "https://github.com/51bodila/all-uncensored-ai",
+    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "stars": 8562,
+    "forks": 959,
+    "language": "Python",
+    "growth": 1359
   },
   {
     "full_name": "career-ops-hq/career-ops",
     "html_url": "https://github.com/career-ops-hq/career-ops",
     "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-    "stars": 90169,
-    "forks": 16319,
+    "stars": 90363,
+    "forks": 16344,
     "language": "JavaScript",
-    "growth": 1275
+    "growth": 1308
   },
   {
     "full_name": "multica-ai/andrej-karpathy-skills",
     "html_url": "https://github.com/multica-ai/andrej-karpathy-skills",
     "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
-    "stars": 242758,
-    "forks": 24169,
+    "stars": 242930,
+    "forks": 24179,
     "language": "-",
-    "growth": 1264
+    "growth": 1297
   },
   {
     "full_name": "citrolabs/ego-lite",
     "html_url": "https://github.com/citrolabs/ego-lite",
     "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
-    "stars": 29412,
-    "forks": 1669,
+    "stars": 29580,
+    "forks": 1677,
     "language": "JavaScript",
-    "growth": 1216
-  },
-  {
-    "full_name": "garrytan/gstack",
-    "html_url": "https://github.com/garrytan/gstack",
-    "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-    "stars": 145479,
-    "forks": 21507,
-    "language": "TypeScript",
-    "growth": 1181
-  },
-  {
-    "full_name": "codecrafters-io/build-your-own-x",
-    "html_url": "https://github.com/codecrafters-io/build-your-own-x",
-    "description": "Master programming by recreating your favorite technologies from scratch.",
-    "stars": 570660,
-    "forks": 53200,
-    "language": "Markdown",
-    "growth": 1180
+    "growth": 1270
   },
   {
     "full_name": "ZhuLinsen/daily_stock_analysis",
     "html_url": "https://github.com/ZhuLinsen/daily_stock_analysis",
     "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-    "stars": 78585,
-    "forks": 60354,
+    "stars": 78672,
+    "forks": 60379,
     "language": "Python",
-    "growth": 1177
+    "growth": 1212
+  },
+  {
+    "full_name": "addyosmani/agent-skills",
+    "html_url": "https://github.com/addyosmani/agent-skills",
+    "description": "Production-grade engineering skills for AI coding agents.",
+    "stars": 126541,
+    "forks": 13162,
+    "language": "JavaScript",
+    "growth": 1183
+  },
+  {
+    "full_name": "codecrafters-io/build-your-own-x",
+    "html_url": "https://github.com/codecrafters-io/build-your-own-x",
+    "description": "Master programming by recreating your favorite technologies from scratch.",
+    "stars": 570823,
+    "forks": 53203,
+    "language": "Markdown",
+    "growth": 1164
   }
 ]
