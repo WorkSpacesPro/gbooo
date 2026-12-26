@@ -3,16 +3,16 @@
     "full_name": "kriasoft/react-starter-kit",
     "html_url": "https://github.com/kriasoft/react-starter-kit",
     "description": "Full-stack React starter kit for multi-tenant SaaS. TypeScript, Bun, tRPC, PostgreSQL, Stripe, and Cloudflare Workers. Run AI coding agents in parallel with a separate database and ports per Git worktree.",
-    "stars": 23750,
-    "forks": 4187,
+    "stars": 23749,
+    "forks": 4186,
     "language": "TypeScript"
   },
   {
     "full_name": "wasp-lang/open-saas",
     "html_url": "https://github.com/wasp-lang/open-saas",
     "description": "A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework.",
-    "stars": 16647,
-    "forks": 1999,
+    "stars": 16648,
+    "forks": 2001,
     "language": "TypeScript"
   },
   {
@@ -51,8 +51,8 @@
     "full_name": "nextify-limited/saasfly",
     "html_url": "https://github.com/nextify-limited/saasfly",
     "description": "Your Next SaaS Template or Boilerplate ! A magic trip start with `bun create saasfly` . The more stars, the more surprises",
-    "stars": 2973,
-    "forks": 434,
+    "stars": 2974,
+    "forks": 435,
     "language": "TypeScript"
   },
   {
@@ -68,7 +68,7 @@
     "html_url": "https://github.com/EinGuterWaran/awesome-opensource-boilerplates",
     "description": "A curated list of production-ready and free SaaS boilerplates and starter templates. Build your next software-as-a-service project with battle-tested open source foundations.",
     "stars": 2030,
-    "forks": 168,
+    "forks": 169,
     "language": "-"
   }
 ]
