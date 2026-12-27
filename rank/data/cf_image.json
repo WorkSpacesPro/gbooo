@@ -3,8 +3,8 @@
     "full_name": "Molunerfinn/PicGo",
     "html_url": "https://github.com/Molunerfinn/PicGo",
     "description": ":rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services  (S3, GitHub, Cloudflare R2, Imgur, Aliyun OSS...). Paste, upload, done.",
-    "stars": 27603,
-    "forks": 2332,
+    "stars": 27605,
+    "forks": 2334,
     "language": "TypeScript"
   },
   {
@@ -12,24 +12,24 @@
     "html_url": "https://github.com/MarSeventh/CloudFlare-ImgBed",
     "description": "🏖️ A serverless, open-source file hosting solution built on Cloudflare. Supports image hosting, secure file storage, and personal cloud drive capabilities.",
     "stars": 7103,
-    "forks": 9099,
+    "forks": 9102,
     "language": "JavaScript"
+  },
+  {
+    "full_name": "elliothux/open-compute",
+    "html_url": "https://github.com/elliothux/open-compute",
+    "description": "Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vectorize、AI Search、Artifacts、Static Assets、Service Bindings、Dynamic Workers、LogTail、Gateway in one Rust binary.",
+    "stars": 4802,
+    "forks": 332,
+    "language": "Rust"
   },
   {
     "full_name": "cf-pages/Telegraph-Image",
     "html_url": "https://github.com/cf-pages/Telegraph-Image",
     "description": "Image Hosting solution, Flickr/imgur alternative, make it easy for users to share their images. Using Cloudflare Pages and Telegraph.",
     "stars": 4707,
-    "forks": 8801,
+    "forks": 8799,
     "language": "HTML"
-  },
-  {
-    "full_name": "elliothux/open-compute",
-    "html_url": "https://github.com/elliothux/open-compute",
-    "description": "Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vectorize、AI Search、Artifacts、Static Assets、Service Bindings、Dynamic Workers、LogTail、Gateway in one Rust binary.",
-    "stars": 4579,
-    "forks": 332,
-    "language": "Rust"
   },
   {
     "full_name": "oznu/docker-cloudflare-ddns",
@@ -51,8 +51,8 @@
     "full_name": "vikiboss/r2-web",
     "html_url": "https://github.com/vikiboss/r2-web",
     "description": "📁 轻盈优雅的 Web 原生 Cloudflare R2 桶文件管理器，一切皆在浏览器中完成。 \\| 📁 A lightweight, elegant, pure-browser Cloudflare R2 file manager. Everything happens right in your browser.",
-    "stars": 513,
-    "forks": 110,
+    "stars": 514,
+    "forks": 111,
     "language": "JavaScript"
   },
   {
@@ -60,14 +60,14 @@
     "html_url": "https://github.com/RoseKhlifa/Image-Studio",
     "description": "开源image2调用图像生成/编辑桌面客户端 · SSE 流式保活,兼容 Cloudflare 524/504 超时截断 · Wails (Go + React/TS) ·   数据 100% 本地",
     "stars": 508,
-    "forks": 54,
+    "forks": 55,
     "language": "Go"
   },
   {
     "full_name": "WisdomSky/Cloudflared-web",
     "html_url": "https://github.com/WisdomSky/Cloudflared-web",
     "description": "Cloudflared-web is a docker image that packages both cloudflared cli and a simple Web UI to easily start or stop remotely-managed Cloudflare tunnel.",
-    "stars": 483,
+    "stars": 484,
     "forks": 53,
     "language": "JavaScript"
   },
@@ -88,14 +88,6 @@
     "language": "Shell"
   },
   {
-    "full_name": "miantiao-me/cloudflare-worker-image",
-    "html_url": "https://github.com/miantiao-me/cloudflare-worker-image",
-    "description": "使用 Cloudflare Worker + Container 处理图片, 依赖 Photon，支持缩放、剪裁、水印、滤镜等功能。",
-    "stars": 377,
-    "forks": 69,
-    "language": "Rust"
-  },
-  {
     "full_name": "kvnang/workers-og",
     "html_url": "https://github.com/kvnang/workers-og",
     "description": "An `og:image` (social card) generator that is fast, browser-less (no Puppeteer), and capable of running on the edge.   This package is designed to be used with Cloudflare Workers (but may be used elsewhere), with the simple API inspired by `@vercel/og`.",
@@ -107,7 +99,7 @@
     "full_name": "CaddyBuilds/caddy-cloudflare",
     "html_url": "https://github.com/CaddyBuilds/caddy-cloudflare",
     "description": "Caddy Docker image with Cloudflare DNS module",
-    "stars": 353,
+    "stars": 354,
     "forks": 82,
     "language": "Dockerfile"
   },
@@ -132,7 +124,7 @@
     "html_url": "https://github.com/roimdev/roim-picx",
     "description": "A free image hosting application based on Cloudflare's Worker, R2, Pages, and D1 architectures.一款基于 Cloudflare 的 Worker、R2、Pages、D1 实现的免费图床应用",
     "stars": 298,
-    "forks": 315,
+    "forks": 314,
     "language": "Vue"
   },
   {
@@ -148,7 +140,7 @@
     "html_url": "https://github.com/KJGX66F/unikraft-xray-node",
     "description": "Unikraft Cloud xray VLESS node: WS primary + XHTTP backup, direct + Cloudflare dual links. GitHub Actions builds the image to GHCR; fork and build your own.",
     "stars": 257,
-    "forks": 489,
+    "forks": 491,
     "language": "Shell"
   },
   {
@@ -238,5 +230,13 @@
     "stars": 153,
     "forks": 29,
     "language": "Vue"
+  },
+  {
+    "full_name": "hassancs91/claude-image-generation",
+    "html_url": "https://github.com/hassancs91/claude-image-generation",
+    "description": "Connect Claude to image generation with Agent Skills. Three levels: a zero-cost code-based design engine, a Three.js 3D renderer, and a real diffusion model on Cloudflare. Plus an AI Storybook pipeline that turns a plain-English story into an illustrated, narrated HTML book.",
+    "stars": 133,
+    "forks": 72,
+    "language": "HTML"
   }
 ]
