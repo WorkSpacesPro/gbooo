@@ -3,71 +3,71 @@
     "full_name": "morluto/rea",
     "html_url": "https://github.com/morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-    "stars": 512016,
-    "forks": 121570,
+    "stars": 513230,
+    "forks": 121706,
     "language": "TypeScript"
   },
   {
     "full_name": "freeCodeCamp/freeCodeCamp",
     "html_url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-    "stars": 460616,
-    "forks": 46891,
+    "stars": 460653,
+    "forks": 46898,
     "language": "TypeScript"
   },
   {
     "full_name": "openclaw/openclaw",
     "html_url": "https://github.com/openclaw/openclaw",
     "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
-    "stars": 396900,
-    "forks": 83309,
+    "stars": 396953,
+    "forks": 83312,
     "language": "TypeScript"
   },
   {
     "full_name": "nilbuild/developer-roadmap",
     "html_url": "https://github.com/nilbuild/developer-roadmap",
     "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-    "stars": 374633,
-    "forks": 45559,
+    "stars": 374698,
+    "forks": 45560,
     "language": "TypeScript"
   },
   {
     "full_name": "deepseek-ai/deepseek-harness",
     "html_url": "https://github.com/deepseek-ai/deepseek-harness",
     "description": "DeepSeek Harness: Everything is a Plugin.",
-    "stars": 300895,
-    "forks": 37930,
+    "stars": 301464,
+    "forks": 37987,
     "language": "TypeScript"
   },
   {
     "full_name": "firecrawl/firecrawl",
     "html_url": "https://github.com/firecrawl/firecrawl",
     "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-    "stars": 224402,
-    "forks": 11708,
+    "stars": 224739,
+    "forks": 11732,
     "language": "TypeScript"
   },
   {
     "full_name": "stablyai/orca",
     "html_url": "https://github.com/stablyai/orca",
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-    "stars": 215823,
-    "forks": 14092,
+    "stars": 218562,
+    "forks": 14264,
     "language": "TypeScript"
   },
   {
     "full_name": "n8n-io/n8n",
     "html_url": "https://github.com/n8n-io/n8n",
     "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-    "stars": 215694,
-    "forks": 62005,
+    "stars": 215798,
+    "forks": 62018,
     "language": "TypeScript"
   },
   {
     "full_name": "vuejs/vue",
     "html_url": "https://github.com/vuejs/vue",
     "description": "This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core",
-    "stars": 210481,
+    "stars": 210479,
     "forks": 33517,
     "language": "TypeScript"
   },
@@ -75,39 +75,39 @@
     "full_name": "microsoft/vscode",
     "html_url": "https://github.com/microsoft/vscode",
     "description": "Visual Studio Code",
-    "stars": 194755,
-    "forks": 43517,
+    "stars": 194791,
+    "forks": 43534,
     "language": "TypeScript"
   },
   {
     "full_name": "anthropics/claude-code",
     "html_url": "https://github.com/anthropics/claude-code",
     "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
-    "stars": 160611,
-    "forks": 24879,
+    "stars": 160758,
+    "forks": 24894,
     "language": "TypeScript"
   },
   {
     "full_name": "iptv-org/iptv",
     "html_url": "https://github.com/iptv-org/iptv",
     "description": "Collection of publicly available IPTV channels from all over the world",
-    "stars": 147700,
-    "forks": 8816,
+    "stars": 147839,
+    "forks": 8825,
     "language": "TypeScript"
   },
   {
     "full_name": "garrytan/gstack",
     "html_url": "https://github.com/garrytan/gstack",
     "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-    "stars": 145971,
-    "forks": 21546,
+    "stars": 146125,
+    "forks": 21561,
     "language": "TypeScript"
   },
   {
     "full_name": "yangshun/tech-interview-handbook",
     "html_url": "https://github.com/yangshun/tech-interview-handbook",
     "description": "Curated coding interview preparation materials for busy software engineers",
-    "stars": 144151,
+    "stars": 144172,
     "forks": 16916,
     "language": "TypeScript"
   },
@@ -115,128 +115,128 @@
     "full_name": "excalidraw/excalidraw",
     "html_url": "https://github.com/excalidraw/excalidraw",
     "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
-    "stars": 138158,
-    "forks": 16769,
+    "stars": 138227,
+    "forks": 16785,
     "language": "TypeScript"
   },
   {
     "full_name": "shadcn-ui/ui",
     "html_url": "https://github.com/shadcn-ui/ui",
     "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
-    "stars": 131725,
-    "forks": 11189,
+    "stars": 131825,
+    "forks": 11208,
     "language": "TypeScript"
   },
   {
     "full_name": "earendil-works/pi",
     "html_url": "https://github.com/earendil-works/pi",
     "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-    "stars": 129886,
-    "forks": 16907,
+    "stars": 130118,
+    "forks": 16945,
     "language": "TypeScript"
   },
   {
     "full_name": "TauricResearch/TradingAgents",
     "html_url": "https://github.com/TauricResearch/TradingAgents",
     "description": "TradingAgents: Towards Agentic Finance Research",
-    "stars": 127505,
-    "forks": 24283,
+    "stars": 127617,
+    "forks": 24295,
     "language": "TypeScript"
   },
   {
     "full_name": "paperclipai/paperclip",
     "html_url": "https://github.com/paperclipai/paperclip",
     "description": "The open-source app everyone uses to manage agents at work",
-    "stars": 124649,
-    "forks": 20808,
+    "stars": 124889,
+    "forks": 20836,
     "language": "TypeScript"
   },
   {
     "full_name": "immich-app/immich",
     "html_url": "https://github.com/immich-app/immich",
     "description": "High performance self-hosted photo and video management solution.",
-    "stars": 124358,
-    "forks": 8112,
+    "stars": 124559,
+    "forks": 8124,
     "language": "TypeScript"
   },
   {
     "full_name": "thedotmack/claude-mem",
     "html_url": "https://github.com/thedotmack/claude-mem",
     "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-    "stars": 124263,
-    "forks": 10994,
+    "stars": 124376,
+    "forks": 11018,
     "language": "TypeScript"
   },
   {
     "full_name": "supabase/supabase",
     "html_url": "https://github.com/supabase/supabase",
     "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
-    "stars": 116462,
-    "forks": 14814,
+    "stars": 116522,
+    "forks": 14826,
     "language": "TypeScript"
   },
   {
     "full_name": "heygen-com/hyperframes",
     "html_url": "https://github.com/heygen-com/hyperframes",
     "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-    "stars": 114597,
-    "forks": 10947,
-    "language": "TypeScript"
-  },
-  {
-    "full_name": "nexu-io/open-design",
-    "html_url": "https://github.com/nexu-io/open-design",
-    "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-    "stars": 113675,
-    "forks": 12702,
+    "stars": 115257,
+    "forks": 11062,
     "language": "TypeScript"
   },
   {
     "full_name": "pingdotgg/t3code",
     "html_url": "https://github.com/pingdotgg/t3code",
     "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-    "stars": 113592,
-    "forks": 18661,
+    "stars": 114741,
+    "forks": 18805,
+    "language": "TypeScript"
+  },
+  {
+    "full_name": "nexu-io/open-design",
+    "html_url": "https://github.com/nexu-io/open-design",
+    "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+    "stars": 113772,
+    "forks": 12712,
     "language": "TypeScript"
   },
   {
     "full_name": "google-gemini/gemini-cli",
     "html_url": "https://github.com/google-gemini/gemini-cli",
     "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-    "stars": 110296,
-    "forks": 15228,
+    "stars": 110335,
+    "forks": 15243,
     "language": "TypeScript"
   },
   {
     "full_name": "microsoft/playwright",
     "html_url": "https://github.com/microsoft/playwright",
     "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
-    "stars": 103554,
-    "forks": 7328,
+    "stars": 103677,
+    "forks": 7343,
     "language": "TypeScript"
   },
   {
     "full_name": "angular/angular",
     "html_url": "https://github.com/angular/angular",
     "description": "Deliver web apps with confidence 🚀",
-    "stars": 101637,
-    "forks": 27455,
+    "stars": 101645,
+    "forks": 27454,
     "language": "TypeScript"
   },
   {
     "full_name": "OpenCut-app/OpenCut",
     "html_url": "https://github.com/OpenCut-app/OpenCut",
     "description": "The open-source CapCut alternative",
-    "stars": 101170,
-    "forks": 10163,
+    "stars": 101226,
+    "forks": 10173,
     "language": "TypeScript"
   },
   {
     "full_name": "ant-design/ant-design",
     "html_url": "https://github.com/ant-design/ant-design",
     "description": "An enterprise-class UI design language and React UI library",
-    "stars": 100794,
-    "forks": 54637,
+    "stars": 100813,
+    "forks": 54650,
     "language": "TypeScript"
   }
 ]

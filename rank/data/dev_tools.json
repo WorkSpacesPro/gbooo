@@ -3,8 +3,8 @@
     "full_name": "HKUDS/DeepTutor",
     "html_url": "https://github.com/HKUDS/DeepTutor",
     "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info",
-    "stars": 69377,
-    "forks": 8421,
+    "stars": 69581,
+    "forks": 8443,
     "language": "Python"
   },
   {
@@ -20,23 +20,23 @@
     "html_url": "https://github.com/voidcosmos/npkill",
     "description": "Easily find and remove old and heavy node_modules 📦, artifacts, caches and dev leftovers 🧹",
     "stars": 9859,
-    "forks": 278,
+    "forks": 279,
     "language": "TypeScript"
   },
   {
     "full_name": "FlorianBruniaux/claude-code-ultimate-guide",
     "html_url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
     "description": "The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.",
-    "stars": 7788,
-    "forks": 974,
+    "stars": 7792,
+    "forks": 976,
     "language": "Python"
   },
   {
     "full_name": "open-free-llm-api/awesome-freellm-apis",
     "html_url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
-    "description": "296+ free LLM APIs & free API keys from 21 providers — synced daily, probed every 3 days, manually reviewed. Real rate limits, credit-card status & OpenAI-compatible endpoints for Gemini, NVIDIA NIM, Groq, OpenRouter. One-click setup for Claude Code, Cursor, Codex & OpenCode.",
-    "stars": 7068,
-    "forks": 1123,
+    "description": "250+ free LLM APIs & free API keys from 21 providers — synced daily, probed every 3 days, manually reviewed. Real rate limits, credit-card status & OpenAI-compatible endpoints for Gemini, NVIDIA NIM, Groq, OpenRouter. One-click setup for Claude Code, Cursor, Codex & OpenCode.",
+    "stars": 7093,
+    "forks": 1129,
     "language": "-"
   },
   {
@@ -51,7 +51,7 @@
     "full_name": "unhappychoice/gitlogue",
     "html_url": "https://github.com/unhappychoice/gitlogue",
     "description": "A cinematic Git commit replay tool for the terminal, turning your Git history into a living, animated story.",
-    "stars": 5323,
+    "stars": 5326,
     "forks": 127,
     "language": "Rust"
   }
