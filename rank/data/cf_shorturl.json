@@ -3,7 +3,7 @@
     "full_name": "xyTom/Url-Shorten-Worker",
     "html_url": "https://github.com/xyTom/Url-Shorten-Worker",
     "description": "A URL Shortener created using Cloudflare worker",
-    "stars": 1791,
+    "stars": 1793,
     "forks": 1294,
     "language": "JavaScript"
   },
@@ -12,7 +12,7 @@
     "html_url": "https://github.com/x-dr/short",
     "description": "一个使用 Cloudflare Pages 创建的 URL 缩短器。A URL Shortener created using Cloudflare Pages",
     "stars": 441,
-    "forks": 797,
+    "forks": 795,
     "language": "HTML"
   },
   {
@@ -27,7 +27,7 @@
     "full_name": "Likenttt/eastlake-cloudflare-worker-short-url",
     "html_url": "https://github.com/Likenttt/eastlake-cloudflare-worker-short-url",
     "description": "A short url system based on cloudflare worker",
-    "stars": 120,
+    "stars": 119,
     "forks": 36,
     "language": "TypeScript"
   },
