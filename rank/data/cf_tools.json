@@ -3,31 +3,31 @@
     "full_name": "miantiao-me/Sink",
     "html_url": "https://github.com/miantiao-me/Sink",
     "description": "⚡ A Simple, Speedy, Secure, and Serverless Link Shortener with Analytics, Running Entirely on Cloudflare.",
-    "stars": 7364,
-    "forks": 5553,
+    "stars": 7365,
+    "forks": 5548,
     "language": "TypeScript"
   },
   {
     "full_name": "benvinegar/counterscale",
     "html_url": "https://github.com/benvinegar/counterscale",
     "description": "Scalable web analytics you run yourself on Cloudflare",
-    "stars": 2237,
-    "forks": 156,
+    "stars": 2238,
+    "forks": 157,
     "language": "TypeScript"
   },
   {
     "full_name": "A7s-AI/a7s-builder",
     "html_url": "https://github.com/A7s-AI/a7s-builder",
     "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
-    "stars": 913,
-    "forks": 403,
+    "stars": 925,
+    "forks": 406,
     "language": "TypeScript"
   },
   {
     "full_name": "RavelloH/InsightFlare",
     "html_url": "https://github.com/RavelloH/InsightFlare",
     "description": "A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.",
-    "stars": 801,
+    "stars": 802,
     "forks": 38,
     "language": "TypeScript"
   },
@@ -67,8 +67,8 @@
     "full_name": "qiayue/pvuv.ai",
     "html_url": "https://github.com/qiayue/pvuv.ai",
     "description": "PVUV.ai : Privacy-friendly, self-hosted web analytics with built-in invalid-traffic detection and AdSense protection. Runs on Cloudflare Workers + D1.",
-    "stars": 188,
-    "forks": 96,
+    "stars": 189,
+    "forks": 97,
     "language": "TypeScript"
   },
   {
@@ -126,6 +126,14 @@
     "stars": 73,
     "forks": 28,
     "language": "HTML"
+  },
+  {
+    "full_name": "noobnooc/searchkeep",
+    "html_url": "https://github.com/noobnooc/searchkeep",
+    "description": "Your search data, kept. Self-hosted SEO, GEO and ASO analytics in your own Cloudflare account: Search Console, Bing, AI crawlers, plus App Store Connect and Google Play store funnels, search terms, ratings and reviews. Ask through MCP or use the built-in dashboard.",
+    "stars": 63,
+    "forks": 38,
+    "language": "TypeScript"
   },
   {
     "full_name": "cloudflare/cloudflare-grafana-app",
