@@ -3,8 +3,8 @@
     "full_name": "miantiao-me/Sink",
     "html_url": "https://github.com/miantiao-me/Sink",
     "description": "⚡ A Simple, Speedy, Secure, and Serverless Link Shortener with Analytics, Running Entirely on Cloudflare.",
-    "stars": 7365,
-    "forks": 5548,
+    "stars": 7368,
+    "forks": 5557,
     "language": "TypeScript"
   },
   {
@@ -19,15 +19,15 @@
     "full_name": "A7s-AI/a7s-builder",
     "html_url": "https://github.com/A7s-AI/a7s-builder",
     "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
-    "stars": 925,
-    "forks": 406,
+    "stars": 933,
+    "forks": 414,
     "language": "TypeScript"
   },
   {
     "full_name": "RavelloH/InsightFlare",
     "html_url": "https://github.com/RavelloH/InsightFlare",
     "description": "A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.",
-    "stars": 802,
+    "stars": 804,
     "forks": 38,
     "language": "TypeScript"
   },
@@ -51,8 +51,8 @@
     "full_name": "uxiaohan/HanAnalytics",
     "html_url": "https://github.com/uxiaohan/HanAnalytics",
     "description": "一个简单的网络分析跟踪器和仪表板，在 Cloudflare Pages 上即可快速部署的网站分析仪表板,无成本稳定运行",
-    "stars": 280,
-    "forks": 170,
+    "stars": 281,
+    "forks": 171,
     "language": "Less"
   },
   {
@@ -131,8 +131,8 @@
     "full_name": "noobnooc/searchkeep",
     "html_url": "https://github.com/noobnooc/searchkeep",
     "description": "Your search data, kept. Self-hosted SEO, GEO and ASO analytics in your own Cloudflare account: Search Console, Bing, AI crawlers, plus App Store Connect and Google Play store funnels, search terms, ratings and reviews. Ask through MCP or use the built-in dashboard.",
-    "stars": 63,
-    "forks": 38,
+    "stars": 64,
+    "forks": 40,
     "language": "TypeScript"
   },
   {
