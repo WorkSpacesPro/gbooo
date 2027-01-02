@@ -12,14 +12,14 @@
     "html_url": "https://github.com/x-dr/short",
     "description": "一个使用 Cloudflare Pages 创建的 URL 缩短器。A URL Shortener created using Cloudflare Pages",
     "stars": 441,
-    "forks": 796,
+    "forks": 795,
     "language": "HTML"
   },
   {
     "full_name": "yusukebe/url-shortener",
     "html_url": "https://github.com/yusukebe/url-shortener",
     "description": "Creating URL Shortener with Cloudflare Pages",
-    "stars": 162,
+    "stars": 161,
     "forks": 24,
     "language": "TypeScript"
   },
